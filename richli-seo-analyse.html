@@ -733,7 +733,7 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
 .kc-svg .lk{stroke:var(--line);stroke-width:1.5;fill:none}
 .kc-svg .lk.g{stroke:var(--muted);stroke-width:2;opacity:.45}
 .kc-svg text{font:500 18px var(--font);fill:var(--ink);text-anchor:middle;paint-order:stroke;stroke:var(--sheet);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
-.kc-svg .gt{font-size:19px;font-weight:700}
+.kc-svg .gt{font-size:19px;font-weight:700;paint-order:stroke;stroke:var(--sheet,#fff);stroke-width:6px;stroke-linejoin:round}
 .kc-svg .grp circle{fill:var(--sheet);stroke:var(--ink);stroke-width:2}
 .kc-svg .nd{cursor:pointer;outline:none}
 .kc-svg .nd circle{stroke:var(--sheet);stroke-width:2}
@@ -741,6 +741,7 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
 .kc-svg .hub circle{fill:var(--ink);stroke:none}
 .kc-svg .hub text{fill:var(--sheet);stroke:none;font-size:20px;font-weight:700}
 .kc-svg .hub .hv{font-size:16px;font-weight:400}
+.kc-svg .hub text.hl{font-size:16px;font-weight:400}
 .kc-svg .vv{fill:var(--muted);font-weight:400}
 .kc-info{border-left:3px solid var(--red);padding:4px 0 4px 16px;display:grid;gap:8px;align-content:start}
 .kc-info h4{font-size:19px;font-weight:500;margin:0}
@@ -753,6 +754,8 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
 .kc-rel i.on{background:var(--red)}
 .kc-ar{display:inline-block;font-size:12.5px;padding:0 8px;border-radius:99px;margin-left:6px;white-space:nowrap}
 .kc-ar.oak{background:var(--oak-soft);color:var(--oak)} .kc-ar.slate{background:var(--slate-soft);color:var(--slate)} .kc-ar.sage{background:var(--sage-soft);color:var(--sage)} .kc-ar.mut{background:var(--ground);color:var(--muted)}
+.kc-svg .vv,.kc-svg .hub .hv,.kc-tabs button small{display:none}
+.kc-svg .gt.gs{font-size:16px}
 .kc-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .kc-tabs button{font:500 17px var(--font);padding:14px 16px;border-radius:12px;border:2px solid var(--line);background:var(--sheet);color:var(--ink);cursor:pointer;text-align:left;display:grid;gap:2px}
 .kc-tabs button small{font-size:14px;font-weight:400;color:var(--muted)}
@@ -777,7 +780,61 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
 .kc-vol span{font-weight:500}
 .kc-it{font-size:14px;color:var(--muted);white-space:nowrap}
 .kc-k{font-size:14px;color:var(--muted);min-width:240px}
-</style>
+/*SM-START*/
+/* Sitemap (Tab 3) */
+.sm-det{font-size:14px;color:var(--muted);display:flex;gap:6px;align-items:center;cursor:pointer}
+.sm-legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--muted);align-items:center}
+.sm-legend b{font-weight:500;color:var(--ink)} .sm-sep{margin-left:10px}
+.sm-c-N{color:var(--good)} .sm-c-M{color:var(--red-ink);text-decoration:line-through} .sm-c-P{color:var(--warn)}
+#smOut h3{font-size:19px;color:var(--red-ink);margin:18px 0 6px;padding-bottom:4px;border-bottom:1px solid var(--line)}
+#smOut ul{list-style:none;margin:0;padding-left:22px;border-left:1px dashed var(--line)}
+#smOut section>ul{padding-left:0;border:0}
+#smOut li{padding:5px 0;font-size:15px}
+.sm-n{font-weight:500}
+.sm-url{color:var(--muted);font-size:12.5px;text-decoration:none;margin:0 6px}
+a.sm-url:hover{color:var(--red-ink)}
+.sm-tag{font-size:11.5px;padding:1px 8px;border-radius:99px;margin-right:6px;font-weight:500;white-space:nowrap}
+.sm-s-N .sm-n{color:var(--good)} .sm-s-N .sm-tag{background:var(--good-soft);color:var(--good)}
+.sm-s-M .sm-n,.sm-s-Xr .sm-n,.sm-s-M .sm-url,.sm-s-Xr .sm-url{color:var(--red-ink);text-decoration:line-through}
+.sm-s-M .sm-tag,.sm-s-Xr .sm-tag{background:var(--red-soft);color:var(--red-ink)}
+.sm-s-P .sm-n{color:var(--warn)} .sm-s-P .sm-tag{background:var(--warn-soft);color:var(--warn)}
+.sm-s-Xn .sm-tag{background:var(--ground);color:var(--muted)}
+.sm-ziel{font-size:12.5px;color:var(--red-ink);margin-right:6px}
+.sm-kw{display:inline-block;padding:1px 9px;border-radius:99px;font-size:13px;margin-right:6px}
+.sm-kw.rankt{background:var(--slate-soft);color:var(--slate)} .sm-kw.chance{background:var(--oak-soft);color:var(--oak)} .sm-kw.hoch{background:var(--red-soft);color:var(--red-ink)} .sm-kw.none{background:var(--ground);color:var(--muted)}
+.sm-m{font-size:12.5px;color:var(--muted)}
+.sm-int{font-size:12px;color:var(--muted);margin-left:6px} .sm-int.no{color:var(--red-ink)}
+.sm-why,.sm-hint,.sm-md{display:block;font-size:13px;margin-top:2px;max-width:100ch}
+.sm-why{color:var(--muted)} .sm-md{color:var(--muted)} .sm-hint{color:var(--slate)} .sm-hint b{font-weight:500}
+#struktur:not(.sm-detail) .sm-why,#struktur:not(.sm-detail) .sm-hint,#struktur:not(.sm-detail) .sm-md{display:none}
+.sm-fp{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15px;max-width:100ch}
+.sm-clar{display:block;width:fit-content;max-width:100ch;margin-top:4px;padding:4px 10px;border-radius:8px;background:var(--warn-soft);color:var(--warn);font-size:13.5px}
+.sm-clar b{font-weight:700}
+.sm-ans{display:block;font-size:13.5px;font-weight:500;color:var(--warn)}
+.sm-fp-ok .sm-ans{color:var(--good)}
+.sm-fp-ok{color:var(--muted)}
+.sm-h4{font-size:15.5px;font-weight:500;margin:12px 0 6px}
+
+.sm-cell{display:inline-block;padding:2px 8px;border-radius:6px;font-size:12.5px;font-weight:500;line-height:1.4}
+.sm-cell.page{background:var(--good-soft);color:var(--good)}
+.sm-cell.title{background:var(--oak-soft);color:var(--oak)}
+.sm-cell.region{background:var(--slate-soft);color:var(--slate)}
+.sm-cell.text{background:transparent;color:var(--mut,#777);border:1px solid currentColor}
+.sm-leg .sm-cell{margin:0 6px 6px 0}
+.sm-mx td{vertical-align:top;font-size:13px;min-width:130px}
+.sm-res{margin:0;padding-left:18px;line-height:1.6}
+.sm-res li{margin-bottom:6px}
+
+.sm-live{display:block;font-size:12px;color:var(--mut,#777);margin-top:2px}
+.sm-live a{color:var(--slate);text-decoration:underline}
+
+.sm-rl .sm-tag{background:var(--good-soft);color:var(--good);font-weight:600}
+.sm-rl .sm-n{font-weight:600}
+.sm-later{opacity:.6}
+.sm-later-h{list-style:none;margin:16px 0 6px;padding-top:10px;border-top:1px dashed var(--line,#ccc);font-size:13px;font-weight:600;color:var(--mut,#777)}
+
+.sm-grp-h{list-style:none;margin:14px 0 4px;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--mut,#777)}
+/*SM-END*/</style>
 
 <header class="band">
   <div class="in">
@@ -793,7 +850,7 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
   <div class="in" role="tablist" id="tablist">
     <button class="tab" role="tab" id="t-ist" aria-controls="ist" aria-selected="true"><span class="n">1</span><span class="tx"><b>SEO-Ist-Zustand</b><span class="s">Sichtbarkeit, Klicks, Rankings</span></span></button>
     <button class="tab" role="tab" id="t-backlinks" aria-controls="backlinks" aria-selected="false" tabindex="-1"><span class="n">2</span><span class="tx"><b>Backlinks</b><span class="s">Vergleich mit Mitbewerbern</span></span></button>
-    <button class="tab" role="tab" id="t-struktur" aria-controls="struktur" aria-selected="false" tabindex="-1"><span class="n">3</span><span class="tx"><b>Website-Struktur</b><span class="s">Hauptnavigation und Mega-Menü</span></span></button>
+    <button class="tab" role="tab" id="t-struktur" aria-controls="struktur" aria-selected="false" tabindex="-1"><span class="n">3</span><span class="tx"><b>Website-Struktur</b><span class="s">Sitemap mit Hauptkeywords</span></span></button>
     <button class="tab" role="tab" id="t-cluster" aria-controls="cluster" aria-selected="false" tabindex="-1"><span class="n">4</span><span class="tx"><b>Keyword-Cluster</b><span class="s">Themen nach Suchvolumen</span></span></button>
     <button class="tab" role="tab" id="t-fragen" aria-controls="fragen" aria-selected="false" tabindex="-1"><span class="n">5</span><span class="tx"><b>Offene Fragen</b><span class="s">Zur Abstimmung</span></span></button>
   </div>
@@ -804,14 +861,14 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
 <div class="in">
   <div class="head">
     <h2>Wo richli.ch heute steht</h2>
-    <p class="lede">Die Sichtbarkeit hat sich seit 2023 mehr als verdoppelt. Gut 40 % der Klicks kommen über den Namen Richli, der Rest über Material und Ort. Dort bringt Linoleum fast alles. Parkett, der wichtigste Bereich, bringt kaum Besucher.</p>
+    <p class="lede">Die Sichtbarkeit hat sich seit 2023 mehr als verdoppelt. Gut ein Drittel der Klicks kommt über den Namen Richli, der Rest über Material und Ort. Dort bringt Linoleum fast alles. Parkett, der wichtigste Bereich, bringt kaum Besucher.</p>
   </div>
 
   <div class="kpis">
-    <div class="kpi"><div class="v">0,31</div><div class="l">Sichtbarkeitsindex Schweiz</div><div class="d"><b class="up">+18 %</b> zum Vorjahr (0,26)</div></div>
-    <div class="kpi"><div class="v">443</div><div class="l">Suchbegriffe in den Top 100</div><div class="d"><b class="down">−6 %</b> zum Vorjahr (472)</div></div>
-    <div class="kpi"><div class="v">267</div><div class="l">Suchbegriffe in den Top 10</div><div class="d"><b class="up">+24 %</b> zum Vorjahr (216)</div></div>
-    <div class="kpi"><div class="v">12 %</div><div class="l">Anteil Markensuchen in den Top 10</div></div>
+    <div class="kpi"><div class="v">0,38</div><div class="l">Sichtbarkeitsindex Schweiz</div><div class="d"><b class="up">+23 %</b> zum Vorjahr (0,31)</div></div>
+    <div class="kpi"><div class="v">395</div><div class="l">Suchbegriffe in den Top 100</div><div class="d"><b class="down">−22 %</b> zum Vorjahr (506)</div></div>
+    <div class="kpi"><div class="v">259</div><div class="l">Suchbegriffe in den Top 10</div><div class="d">gleich wie im Vorjahr (260)</div></div>
+    <div class="kpi"><div class="v">36 %</div><div class="l">Anteil Klicks über den Namen Richli</div></div>
   </div>
 
   <div class="sheet">
@@ -823,7 +880,7 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
       </div>
     </div>
     <div class="chart-scroll"><svg id="trend" viewBox="0 0 1000 300" width="100%" style="min-width:620px" role="img" aria-label="Verlauf Sichtbarkeit richli.ch"></svg></div>
-    <p class="note">Sichtbarkeit: wie präsent richli.ch bei Google ist, gemessen jede Woche über eine feste Liste von Suchbegriffen. Quelle: SISTRIX, Oktober 2026</p>
+    <p class="note">Sichtbarkeit: wie präsent richli.ch bei Google ist, gemessen jede Woche über eine feste Liste von Suchbegriffen. Quelle: SISTRIX, Dezember 2026</p>
   </div>
 
   <div class="sheet">
@@ -832,7 +889,7 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
       <thead><tr><th>Website</th><th colspan="2">Sichtbarkeitsindex</th><th class="r">Suchbegriffe in den Top 10</th></tr></thead>
       <tbody id="visBody"></tbody>
     </table></div>
-    <p class="note">Quelle: SISTRIX, Oktober 2026</p>
+    <p class="note">Quelle: SISTRIX, Dezember 2026</p>
   </div>
 
   <div class="stack">
@@ -845,7 +902,7 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
           <thead><tr><th>Landingpage</th><th colspan="2">Klicks pro Monat</th><th>Bester Suchbegriff</th><th class="r">Position</th></tr></thead>
           <tbody id="lpBody"></tbody>
         </table>
-        <p class="note">Quelle: SISTRIX, Oktober 2026</p>
+        <p class="note">Quelle: SISTRIX, Dezember 2026</p>
       </div>
     </div>
 
@@ -862,7 +919,7 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
         <thead><tr><th>Suchbegriff</th><th class="r">Suchen</th><th class="r">Position</th><th>Landingpage</th></tr></thead>
         <tbody id="rankBody"></tbody>
       </table></div>
-      <p class="note">Quelle: SISTRIX, Oktober 2026</p>
+      <p class="note">Quelle: SISTRIX, Dezember 2026</p>
     </div>
   </div>
 </div>
@@ -921,24 +978,29 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
 <section class="panel" id="struktur" role="tabpanel" aria-labelledby="t-struktur" hidden>
 <div class="in">
   <div class="head">
-    <h2>Hauptnavigation</h2>
+    <h2>Sitemap</h2>
   </div>
-  <p class="hg-hint" id="hgHint">Es gibt ein einziges Mega-Menü. «Menü» öffnet es vollständig, die Punkte mit Plus öffnen es direkt beim passenden Bereich. Es legt sich über die ganze Seite und schliesst mit dem X oder der Esc-Taste.</p>
-  <div id="navWrap" style="display:grid;gap:22px"></div>
-  <div class="sheet ps-sheet" id="pageSum"></div>
+  <div class="sheet">
+    <div id="smOut"></div>
+  </div>
 </div>
+
 </section>
 
 <!-- 4 Keyword-Cluster -->
+<!--KC-START-->
+<script>
+var SM_KC = {"pages": {"k0": ["Parkett Luzern", "/parkett/", "parkett luzern 30 · parkett 1950 · parkettboden 1500 · holzboden 450 · parkett kaufen 250 · buchenparkett 110 · parkett kaufen schweiz 100 · eschenparkett 90 · parkett schweiz 80 · ahornparkett 80 · parkett arten 60 · parkettarten 50 · bambusparkett 40 · parkett dunkel 30 · massivparkett 30 · kirschbaum parkett 20 · dunkler parkett 20 · eiche parkett hell 20 · mehrschichtparkett 20 · parkett fachgeschäft 10 · parkett händler 10 · parkett anbieter 10 · parkett beratung 10 · parkett geschäft 10 · parkettleger luzern 10 · parkett schleifen luzern 10 · parkett firmen luzern 10 · parkett kriens 10 · parkett sursee 10 · parkett rothenburg 10 · kirschbaumparkett 10 · helle eiche parkett 10 · helles parkett 10 · heller parkett 10 · massivparkett oder mehrschichtparkett 10 · parkett verlegen luzern 10", 5100, 0], "k6": ["Eichenparkett", "/parkett/eiche/", "eichenparkett 400 · parkett eiche 250 · eiche geräuchert 110 · eiche parkett 100 · eichenboden 50 · eiche geölt 40 · parkett eiche rustikal 40 · eiche weiss geölt 40 · räuchereiche parkett 10", 1040, 0], "k7": ["Nussbaumparkett", "/parkett/nussbaum/", "nussbaum parkett 70 · nussbaumparkett 20 · walnuss parkett 10", 100, 0], "k31": ["Lärchenparkett", "/parkett/laerche/", "lärche parkett 30 · lärchenparkett 10", 40, 1], "k8": ["Fischgrät & Chevron", "/parkett/fischgraet/", "parkett fischgrät verlegen 20 · fischgrätparkett 550 · fischgrat parkett 60 · chevron parkett 30 · fischgrät parkett verlegen 10", 670, 0], "k10": ["Fertig- & Mehrschichtparkett", "/parkett/fertigparkett/", "fertigparkett 80", 80, 0], "k11": ["Landhaus- & Massivholzdielen", "/parkett/massivholzdielen/", "dielenboden 100 · landhausdielen 90 · landhausdiele eiche 60 · massivholzdielen 50 · schiffsboden 50", 350, 0], "k14": ["Stab-, Riemen-, Tafel- & Klötzliparkett", "/parkett/stabparkett/", "stabparkett 40 · klötzliparkett 100 · mosaikparkett 50 · tafelparkett 50 · riemenparkett 50", 290, 0], "k1": ["Parkett verlegen", "/parkett/verlegen/", "parkett verlegen kosten 30 · parkettleger 100 · trittschalldämmung parkett 60 · parkett mit trittschalldämmung 20 · parkettleger in der nähe 10 · parkett verlegen lassen 10 · parkettleger kosten 10 · parkettleger preise 10 · parkett verlegen preis 10 · parkettboden verlegen lassen 10 · parkettverlegung 10 · parkettverleger 10 · parkett sockelleisten 10 · sockelleisten montieren lassen 10 · trittschall parkett 10 · trittschalldämmung parkett schwimmend 10 · trittschalldämmung parkett fussbodenheizung 10 · trittschalldämmung unter parkett 10 · trittschalldämmung fussbodenheizung 10", 360, 0], "k2": ["Parkett sanieren & restaurieren", "/parkett/sanieren/", "parkett sanieren 20 · parkett restaurierung 20 · parkett sanieren kosten 10 · parkett aufbereiten 10", 60, 1], "k3": ["Parkett schleifen & versiegeln", "/parkett/schleifen/", "parkett schleifen 300 · parkett abschleifen 100 · parkettboden schleifen 90 · parkettschleifen 50 · parkett abschleifen kosten 30 · parkett abschleifen und versiegeln 30 · parkett schleifen kosten 20 · parkett renovieren 20 · parkett schleifen lassen 10 · parkett abschleifen lassen 10 · parkett schleifen preis 10 · parkettsanierung 10 · parkettrenovation 10 · parkettrenovierung 10", 700, 0], "k4": ["Parkett grundreinigen & nachölen", "/parkett/oelen/", "professionelle parkettreinigung 10 · parkett ölen lassen 10 · parkett grundreinigung 10 · parkett reinigen lassen 10 · parkett ölen luzern 10", 50, 0], "k5": ["Parkett reparieren", "/parkett/reparieren/", "parkett reparatur 20 · parkett ausbessern 20 · parkettreparatur 10 · parkett reparieren lassen 10 · parkett reparieren luzern 10", 70, 0], "k15": ["Treppenbeläge & Treppenrenovation", "/parkett/treppen/", "parkett treppe 20 · holztreppe renovieren 80 · treppe renovieren 30 · treppe mit parkett verkleiden 20 · treppe renovieren lassen 10 · treppenrenovation 10 · treppensanierung 10 · treppen parkett 10 · treppe parkett 10 · treppe renovieren luzern 10", 210, 0], "k19": ["WOODlife", "/parkett/woodlife/", "woodlife 10", 10, 0], "k64": ["Plattenleger & Platten Luzern", "/platten/", "plattenleger luzern 40 · plattenleger 550 · plättli 200 · plattenleger in der nähe 100 · fliesen reparieren 30 · plattengeschäft 20 · fliesengeschäft 10 · fliesenhandel 10 · plattenausstellung luzern 10 · platten luzern 10 · plattenleger kosten 10 · plättli kaufen 10 · fliese ersetzen 10 · fliesen ausbessern 10 · fliesen austauschen 10 · plattenleger kriens 10 · plattenleger kanton luzern 10 · plattenleger emmenbrücke 10 · plattengeschäft luzern 10", 1070, 0], "k65": ["Keramik & Feinsteinzeug", "/platten/keramik/", "keramikplatten 400 · bodenplatten 650 · feinsteinzeug 350 · bodenplatten keramik 100 · keramik platten 100 · keramik bodenplatten 70 · keramische platten 60 · bodenplatten keramik innen 40", 1770, 0], "k66": ["Naturstein", "/platten/naturstein/", "natursteine luzern 10 · naturstein 700 · natursteinplatten 600 · naturstein luzern 20 · granit luzern 10", 1340, 0], "k67": ["Travertin, Marmor & Natursteinsorten", "/platten/natursteinsorten/", "quarzit platten 10 · travertin platten 250 · marmorboden 80 · sandsteinplatten 70", 410, 0], "k71": ["Platten in Holzoptik", "/platten/holzoptik/", "bodenplatten holzoptik 100 · platten holzoptik 50 · plattenboden holzoptik 40 · platten in holzoptik 30 · holzimitat platten 20", 240, 0], "k72": ["Wandplatten", "/platten/wand/", "boden und wandplatten 10 · wandplatten verlegen 10 · wandplatten bad 10 · wandplatten küche 10", 40, 0], "k73": ["Badezimmer-Platten", "/platten/badezimmer/", "plättli badezimmer 70 · badezimmer platten 150 · badezimmer boden 40 · dusche platten 30 · keramikplatten für badezimmer 30 · nasszellen platten 10", 330, 0], "k74": ["Badsanierung & Badumbau Luzern", "/platten/badsanierung/", "bad renovation 90 · badsanierung 300 · badumbau 300 · bad renovieren 200 · badrenovation 100 · badsanierung kosten 70 · badumbau kosten 30 · badsanierung luzern 10 · badumbau luzern 10 · bad renovieren luzern 10", 1120, 0], "k75": ["Bodenebene Duschen & Duschsanierung", "/platten/duschsanierung/", "badewanne durch dusche ersetzen 40 · badewanne raus dusche rein 40 · dusche sanieren 40 · bodengleiche dusche 10", 130, 1], "k76": ["Fugen erneuern", "/platten/fugen-erneuern/", "fugen erneuern lassen 10 · silikonfugen erneuern lassen 10 · fugen erneuern kosten 10 · silikonfugen ersetzen 10 · fugen sanieren 10", 50, 0], "k38": ["Bodenbeläge Luzern", "/bodenbelaege/", "bodenbeläge luzern 20 · bodenbeläge 1050 · bodenleger 550 · bodenleger in der nähe 100 · bodenleger luzern 60 · bodenbeläge schweiz 30 · bodenbeläge kaufen 20 · bodenleger offerte 20 · bodenbelag kaufen 10 · bodenbeläge geschäft 10 · bodenbelag fachgeschäft 10 · bodenleger kriens 10 · bodenleger emmenbrücke 10 · bodenbeläge kriens 10 · bodenbeläge ebikon 10 · bodenleger sursee 10 · bodenleger kosten 10", 1940, 0], "k39": ["Vinyl- & Designböden", "/bodenbelaege/vinyl/", "pvc böden 10 · vinylboden 3400 · pvc-boden 1000 · vinylboden holzoptik 400 · vinylböden 100 · klebevinyl 60 · vinylboden kaufen 60 · rigid-vinyl 50 · vinylboden steinoptik 50 · bodenbeläge vinyl 30 · vinylboden verlegen preis 10 · vinylboden verlegen lassen 10", 5180, 0], "k40": ["Laminat", "/bodenbelaege/laminat/", "laminat günstig verlegen lassen 10 · laminat verlegen kosten 30 · laminat verlegen lassen 10 · laminat verlegen günstig 10 · günstig laminat verlegen 10", 70, 0], "k41": ["Linoleum", "/bodenbelaege/linoleum/", "linoleum 1850 · linoleum bodenbelag 1050 · linoleumboden 700 · marmoleum 100 · linol 100 · linoleum kaufen 90 · linoleum verlegen lassen 10", 3900, 0], "k42": ["Kork", "/bodenbelaege/kork/", "kork bodenbelag 60 · korkboden 600 · korkboden verlegen 50 · korkparkett 40", 750, 0], "k43": ["Kautschuk", "/bodenbelaege/kautschuk/", "kautschuk bodenbelag 80 · pirelli boden 40 · kautschukboden 30 · kautschuk boden 20", 170, 0], "k44": ["Teppich & Spannteppich", "/bodenbelaege/teppich/", "teppiche luzern 30 · spannteppich 350 · teppichboden 350 · wollteppichboden 70 · teppichgeschäft 30 · kugelgarn teppich 20 · hotelteppich 10 · teppich verlegen kosten 10 · teppich verlegen lassen 10 · teppichfliesen verlegen 10 · teppichfliesen büro 10 · nadelfilz verlegen 10 · teppichgeschäft luzern 10 · teppich verlegen luzern 10 · teppich luzern 10", 940, 0], "k45": ["Teppiche nach Mass", "/bodenbelaege/teppiche-nach-mass/", "teppich nach mass schweiz 100 · teppich nach mass 100", 200, 1], "k50": ["Individuelle Objektteppiche & bedruckte Böden", "/bodenbelaege/individuelle-objektteppiche/", "objektteppich 10 · bedruckter teppich 10 · digitaldruck teppich 10 · logoteppich 10 · teppich bedrucken lassen 10 · bodenleitsystem 10", 60, 1], "k48": ["Schmutzfangmatten", "/bodenbelaege/matten/", "sauberlaufzone 40 · logomatte 20 · logomatten 20 · sauberlaufzonen 20 · schmutzfangmatte nach mass 10 · schmutzfangmatte gewerbe 10 · eingangsmatte gewerbe 10 · mattenrahmen 10", 140, 0], "k49": ["Schmutzschleusen", "/bodenbelaege/schmutzschleusen/", "schmutzschleuse 600 · schmutzschleuse teppich 600 · schmutzschleusen 80 · schmutzschleuse eingangsbereich 70 · schmutzschleusen teppich 40 · schmutzschleuse eingang 30 · schmutzschleusenteppich 30 · schmutzschleuse nach mass 20", 1470, 0], "k89": ["Vorhänge nach Mass Luzern", "/vorhaenge/", "vorhänge luzern 20 · vorhänge nach mass 850 · vorhang nach mass 350 · innendekorateur 300 · vorhänge wohnzimmer 250 · vorhänge kinderzimmer 250 · leinenvorhänge 200 · küchenvorhänge 150 · vorhangstoffe 100 · vorhänge küche 90 · küchenvorhang 90 · vorhang küche 80 · innendekoration 70 · leinenvorhang 70 · vorhänge beratung 40 · dekostoffe 40 · vorhang badezimmer 40 · vorhangatelier 30 · samtvorhang 30 · vorhang atelier 20 · innendekoration luzern 20 · vorhang beratung 20 · samtvorhänge 20 · vorhanggeschäft 10 · vorhangberatung 10 · vorhang luzern 10 · vorhänge emmenbrücke 10 · innendekorateur luzern 10 · vorhänge ausmessen 10 · dekorvorhänge 10 · dekovorhänge 10 · seitenvorhänge 10 · vorhänge kriens 10 · vorhänge emmen 10 · vorhangatelier luzern 10", 3250, 0], "k90": ["Tag- & Nachtvorhänge", "/vorhaenge/tag-nacht/", "tag und nacht vorhänge 10 · nachtvorhänge 400 · tagvorhänge 40", 450, 0], "k94": ["Flächenvorhänge & Sichtschutz", "/vorhaenge/flaechenvorhaenge/", "flächenvorhang nach mass 20 · flächenvorhang 600 · schiebevorhänge 250 · flächenvorhänge 200 · schiebevorhang 150", 1220, 0], "k103": ["Vorhänge Schlafzimmer & Verdunkelung", "/vorhaenge/schlafzimmer/", "vorhänge für schlafzimmer 50 · vorhänge schlafzimmer 100 · verdunkelungsvorhänge 100 · verdunkelungsvorhänge nach mass 20", 270, 0], "k93": ["Thermovorhänge", "/vorhaenge/thermovorhang/", "thermovorhang nach mass 10 · thermovorhang 150", 160, 0], "k92": ["Akustik- & Schallschutzvorhänge", "/vorhaenge/akustik/", "akustikvorhang 250 · schallschutzvorhang 60", 310, 0], "k95": ["Plissees nach Mass", "/vorhaenge/plissees/", "plissee vorhang 50 · plissee 2850 · plissees 350 · plissee nach mass 200 · wabenplissee 150 · duette plissee 40 · verdunkelungsplissee 30 · plissee montage 30 · faltstore 20 · plissee montieren lassen 10 · plissee beratung 10 · luxaflex duette 10", 3750, 0], "k96": ["Rollos nach Mass", "/vorhaenge/rollos/", "rollo nach mass 30 · rollos 1150 · rollo 1000 · rollo fenster 200 · rollos nach mass 30 · rollo montieren lassen 10", 2420, 0], "k97": ["Raffrollos", "/vorhaenge/raffrollos/", "raffrollo nach mass 10 · raffrollo 450 · raffrollos 100", 560, 0], "k98": ["Vertikallamellen", "/vorhaenge/vertikallamellen/", "lamellenvorhang nach mass 10 · lamellenvorhang 600 · lamellenvorhänge 100 · vertikallamellen 80 · vertikal lamellen 10", 800, 0], "k100": ["Vorhangschienen & Montage", "/vorhaenge/vorhangsysteme/", "vorhangschiene montieren lassen 50 · vorhangstangen 250 · vorhangsysteme 100 · vorhangschiene montieren 60 · deckenschiene 20 · vorhangschiene nach mass 10 · vorhangstange nach mass 10", 500, 0], "k101": ["Nähservice", "/vorhaenge/naehen-kuerzen/", "vorhänge nähen lassen 100 · vorhänge kürzen lassen 60 · vorhänge montage 10 · vorhänge montieren lassen 10 · vorhänge aufhängen lassen 10 · vorhang montage 10", 200, 0], "k104": ["Vorhänge Büro & Objekt", "/vorhaenge/buero-objekt/", "büro vorhänge 40 · vorhänge büro 30 · büro vorhang 30 · vorhang für büro 10", 110, 0], "k143": ["Team & Geschichte", "/ueber-uns/", "", 0, 0], "k144": ["Handwerk", "/ueber-uns/handwerk/", "", 0, 0], "k147": ["Karriere", "/karriere/", "", 0, 0], "k148": ["Lehrstellen", "/karriere/lehrstellen/", "bodenleger lehrstellen 10", 10, 0], "k129": ["Ausstellung Emmenbrücke bei Luzern", "/ausstellung/", "parkett ausstellung 90 · bodenbelag ausstellung 30 · badezimmer ausstellung luzern 30 · bodenbeläge ausstellung 20 · plättli ausstellung 20 · plattenausstellung 10 · platten ausstellung 10 · fliesen ausstellung 10 · parkettausstellung 10 · parkett showroom 10 · showroom parkett 10 · boden ausstellung 10", 260, 0], "k130": ["Beratungstermin buchen", "/ausstellung/termin/", "", 0, 0], "k149": ["Kontakt", "/kontakt/", "", 0, 0], "k133": ["Geschäftskunden", "/geschaeftskunden/", "", 0, 0], "k113": ["Objektarten", "/objekte/", "büroteppich 80 · sportboden 40 · turnhallenboden 30 · sporthallenboden 10 · bodenbelag büro 10 · teppichboden büro 10 · bodenbelag schule 10 · bodenbelag kindergarten 10", 200, 0], "k135": ["Für Verwaltungen", "/verwaltungen/", "", 0, 0], "k134": ["Für Architekten & Bauleitung", "/architekten/", "", 0, 0], "k124": ["Unterhalt & Mieterwechsel", "/geschaeftskunden/unterhalt-mieterwechsel/", "", 0, 0], "k136": ["Ausschreibungen & Unternehmervarianten", "/geschaeftskunden/ausschreibungen/", "", 0, 0], "k121": ["Muster & Bemusterung", "/geschaeftskunden/muster/", "bodenbelag muster 10", 10, 0], "k9001": ["Parkett, Böden, Platten & Vorhänge Luzern", "/regionen/luzern/", "", 0, 1], "k17": ["Parkett & Bodenleger Zug", "/regionen/zug/", "parkett zug 40 · bodenleger zug 30 · parkettleger zug 30 · bodenbeläge zug 10 · bodenleger cham 10 · bodenbeläge baar 10 · bodenbeläge cham 10 · vorhänge zug 10 · vorhänge cham 10 · teppich zug 10 · teppich cham 10 · teppich baar 10 · plattenleger zug 10 · plattenleger kanton zug 10 · plattenleger cham 10 · plattenleger baar 10 · parkett schleifen zug 10 · parkett reinigen zug 10 · parkett reinigen cham 10 · parkett reinigen baar 10 · parkett cham 10 · parkett baar 10 · badumbau zug 10 · badumbau cham 10 · badsanierung zug 10 · badsanierung cham 10 · bad renovieren zug 10", 340, 0], "k53": ["Bodenbeläge & Plattenleger Nid- & Obwalden", "/regionen/nid-obwalden/", "bodenbeläge nidwalden 30 · plattenleger obwalden 30 · plattenleger engelberg 30 · parkett nidwalden 10 · parkett obwalden 10 · parkett stans 10 · vorhänge stans 10 · plattenleger nidwalden 10 · bodenleger nidwalden 10", 150, 0], "k182": ["Bodenleger & Parkett Aargau", "/regionen/aargau/", "bodenleger aargau 100 · parkett aargau 40 · parkett aarau 20 · bodenleger aarau 20 · parkett reinach 10", 190, 1], "k9300": ["Plattenleger Aargau", "/regionen/aargau-plattenleger/", "plattenleger aargau 100 · plattenleger aarau 50 · plattenleger reinach 10", 160, 1], "k161": ["Parkett geölt oder versiegelt?", "/ratgeber/parkett-geoelt-oder-versiegelt/", "parkett geölt oder versiegelt was ist besser 10 · parkett versiegelt 200 · parkett geölt 40 · geölt oder versiegelt 30 · parkett geölt oder versiegelt 30 · parkett versiegeln oder ölen 10", 320, 4], "k163": ["Kratzer und Dellen im Parkett", "/ratgeber/parkett-kratzer/", "hohlstellen parkett 10 · parkett reparieren 250 · parkett kratzer entfernen 40 · parkett schüsselt 10", 310, 4], "k165": ["Wie ölt man Parkett?", "/ratgeber/parkett-oelen/", "parkett nachölen 20 · parkett ölen 250 · holzboden nachölen 10", 280, 4], "k154": ["Welcher Boden für welchen Raum?", "/ratgeber/boden-fuer-jeden-raum/", "bodenbelag bad 10", 10, 3], "k155": ["Bodenebene Dusche mit Platten", "/ratgeber/bodenebene-dusche/", "bodenebene dusche 60", 60, 3], "k156": ["Feinsteinzeug oder Keramik?", "/ratgeber/feinsteinzeug-keramik/", "unterschied feinsteinzeug keramik 10 · feinsteinzeug oder keramik 10", 20, 3], "k157": ["Naturstein reinigen", "/ratgeber/naturstein-reinigen/", "steinboden reinigen 100", 100, 3], "k158": ["Parkett im Badezimmer", "/ratgeber/parkett-badezimmer/", "parkett badezimmer 40", 40, 3], "k159": ["Parkett-Dicke & Verlegerichtung", "/ratgeber/parkett-dicke-verlegerichtung/", "parkett verlegerichtung 20", 20, 3], "k160": ["Parkett auf Fussbodenheizung", "/ratgeber/parkett-fussbodenheizung/", "parkett bodenheizung 10 · parkett auf fussbodenheizung 10 · parkett fussbodenheizung 10", 30, 3], "k162": ["Was kostet Parkett?", "/ratgeber/parkett-kosten/", "parkett preise 30", 30, 3], "k164": ["Parkett oder Laminat?", "/ratgeber/parkett-oder-laminat/", "parkett oder laminat 40", 40, 3], "k166": ["Parkett & Holzboden reinigen", "/ratgeber/parkett-reinigen-pflegen/", "parkett pflegeanleitung 10 · parkettpflege 100 · pflegeanleitung parkett geölt 10", 120, 3], "k167": ["Parkett selber schleifen?", "/ratgeber/parkett-schleifen/", "parkett versiegeln 100 · parkett auffrischen 30 · parkett versiegeln wartezeit 10 · parkett selber bürsten 10", 150, 3], "k168": ["Parkett-Verlegemuster", "/ratgeber/parkett-verlegemuster/", "parkett verlegearten 50", 50, 3], "k169": ["Parkett verlegen: Ablauf und Kosten", "/ratgeber/parkett-verlegen/", "parkett schwimmend verlegen 50 · parkett verlegen 300", 350, 3], "k171": ["Wann Silikonfugen erneuern?", "/ratgeber/silikonfugen/", "silikonfugen erneuern 300 · fugen erneuern 200", 500, 3], "k176": ["Vinylboden reinigen", "/ratgeber/vinylboden-reinigen/", "vinylboden reinigen 100", 100, 3], "k177": ["Vorhänge richtig waschen", "/ratgeber/vorhaenge-waschen/", "vorhänge waschen 550 · vorhang waschen 100", 650, 3]}, "areas": [{"label": "Parkett", "groups": [["Übersicht", ["k0"]], ["Holzarten", ["k6", "k7", "k31"]], ["Verlegearten & Formate", ["k8", "k10", "k11", "k14"]], ["Dienstleistungen", ["k1", "k2", "k3", "k4", "k5", "k15"]], ["Exklusiv", ["k19"]]]}, {"label": "Platten & Naturstein", "groups": [["Übersicht", ["k64"]], ["Materialien", ["k65", "k66", "k67", "k71", "k72"]], ["Badezimmer", ["k73", "k74", "k75", "k76"]]]}, {"label": "Bodenbeläge", "groups": [["Übersicht", ["k38"]], ["Vinyl, Linoleum & Co.", ["k39", "k40", "k41", "k42", "k43"]], ["Teppich", ["k44", "k45", "k50"]], ["Eingänge & Objekte", ["k48", "k49"]]]}, {"label": "Vorhänge", "groups": [["Übersicht", ["k89"]], ["Vorhangarten", ["k90", "k94", "k103", "k93", "k92"]], ["Rollos & Plissees", ["k95", "k96", "k97", "k98"]], ["Service & Objekt", ["k100", "k101", "k104"]]]}, {"label": "Über uns", "groups": [["Unternehmen", ["k143", "k144", "k147", "k148"]], ["Besuch & Kontakt", ["k129", "k130", "k149"]], ["Geschäftskunden", ["k113", "k135", "k134", "k124", "k136", "k121"], [["", ["k113"]], ["Kundengruppen", ["k135", "k134"]], ["Angebot für Geschäftskunden", ["k124", "k136", "k121"]]], "k133"], ["Regionen", ["k9001", "k17", "k53", "k182", "k9300"]]]}, {"label": "Ratgeber", "groups": [["Zum Relaunch", ["k161", "k163", "k165"]], ["Weiterer Ausbau nach dem Relaunch", ["k154", "k155", "k156", "k157", "k158", "k159", "k160", "k162", "k164", "k166", "k167", "k168", "k169", "k171", "k176", "k177"]]]}]};
+</script>
+<!--KC-END-->
 <section class="panel" id="cluster" role="tabpanel" aria-labelledby="t-cluster" hidden>
 <div class="in">
   <div class="head">
     <h2>Welche Themen werden am meisten gesucht?</h2>
-    <p class="lede">Für jedes Thema im Menü die Suchbegriffe, die zur Suchabsicht eines Fachbetriebs passen, mit Suchen pro Monat in der Schweiz.</p>
-    <p class="kc-hint">Die Infos dienen zur Orientierung und groben Priorisierung von Inhalten. Ein genaues Keyword-Mapping berücksichtigt auch den Wettbewerb (wo haben wir die grösste Chance zu ranken), nicht nur das reine Suchvolumen.</p>
+        <p class="kc-hint">Die Infos dienen zur Orientierung und groben Priorisierung von Inhalten. Das finale Keyword-Mapping berücksichtigt auch den Wettbewerb (wo haben wir die grösste Chance zu ranken), nicht nur das reine Suchvolumen.</p>
   </div>
 
-  <div class="sheet">
+  <div class="sheet" hidden>
     <h3>Potenzial</h3>
     <div class="kc-pot" id="kcPot"></div>
   </div>
@@ -961,7 +1023,7 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
 <section class="panel" id="fragen" role="tabpanel" aria-labelledby="t-fragen" hidden>
 <div class="in">
   <div class="head"><h2>Offene Fragen</h2></div>
-  <ol class="oq-list"><li class="oq"><span class="oq-n">1</span><p>Sollen Generalunternehmer oder öffentliche Auftraggeber stärker angesprochen werden?</p></li><li class="oq"><span class="oq-n">2</span><p>Welche Holzarten, Formate und Oberflächen sind im Parkett-Sortiment?</p></li><li class="oq"><span class="oq-n">3</span><p>Sind Outdoor-Teppiche und Vorhangschienen Teil des Sortiments?</p></li><li class="oq"><span class="oq-n">4</span><p>Dürfen Preise oder Preisspannen auf der Website stehen?</p></li><li class="oq"><span class="oq-n">5</span><p>Was ist das Kernziel der Website, etwa Offertanfrage, Beratungstermin, Anruf oder WhatsApp? So können wir die passenden Conversion-Elemente im Content einplanen.</p></li><li class="oq"><span class="oq-n">6</span><p>Bietet Richli die ganze Badsanierung an, mit Partnern für Sanitär und Elektro? Dann lohnt sich eine eigene Seite.</p></li></ol>
+  <ol class="oq-list"><li class="oq"><span class="oq-n">1</span><p>Sind Waschbecken aus Platten ein Thema?</p></li><li class="oq"><span class="oq-n">2</span><p>Bietet Richli Teppichreinigung an? «teppichreinigung luzern» hat 70 Suchen pro Monat. Wenn ja, kommt sie als Abschnitt auf die Teppich-Seite.</p></li><li class="oq"><span class="oq-n">3</span><p>Bringen die Ratgeber-Artikel «Bodenebene Dusche mit Platten» und «Parkett verlegen: Ablauf und Kosten» heute Besucher? Wenn nicht, fallen sie weg.</p></li></ol>
 </div>
 </section>
 
@@ -974,9 +1036,9 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
   function posPill(p){ return '<span class="pos ' + (p <= 3 ? "p1" : "p2") + '">' + p + '</span>'; }
 
   /* ---------- 1 Verlauf (Sistrix CH, wöchentlich ab 2.10.2023; erfasst neueste zuerst) ---------- */
-  var vis = [0.3078,0.3022,0.296,0.2925,0.2958,0.302,0.339,0.3111,0.3189,0.3172,0.3085,0.3049,0.3044,0.2668,0.2932,0.3034,0.3202,0.3203,0.3108,0.2779,0.2442,0.3084,0.3271,0.2268,0.2689,0.2676,0.2887,0.3403,0.3427,0.3138,0.4221,0.3915,0.2607,0.2633,0.2772,0.3104,0.2963,0.279,0.2547,0.2566,0.2641,0.2522,0.2489,0.2734,0.263,0.3133,0.2995,0.2944,0.3039,0.2902,0.2847,0.2701,0.2604,0.257,0.2466,0.252,0.253,0.2562,0.2556,0.2069,0.2319,0.1932,0.183,0.2075,0.2329,0.214,0.1723,0.188,0.2046,0.1934,0.2055,0.1971,0.1956,0.1647,0.2168,0.2089,0.207,0.1869,0.1992,0.1858,0.1825,0.1807,0.1798,0.1467,0.1546,0.1241,0.1325,0.1713,0.1572,0.1602,0.1963,0.1629,0.1242,0.1195,0.1279,0.1307,0.1332,0.1461,0.158,0.1532,0.1471,0.1367,0.1474,0.1526,0.1566,0.1718,0.1923,0.1696,0.177,0.1685,0.1652,0.1716,0.1631,0.1806,0.1673,0.1841,0.2042,0.2034,0.1812,0.1828,0.1812,0.1508,0.1552,0.1589,0.1649,0.1737,0.1487,0.1453,0.1468,0.138,0.1379,0.1435,0.1031,0.1193,0.1453,0.1317,0.1343,0.1252,0.1091,0.1079,0.1064,0.1065,0.1065,0.1107,0.1145,0.113,0.1121,0.1169,0.1205,0.1165,0.1218,0.1279,0.1353,0.1234,0.122,0.1323,0.1179,0.1222,0.12,0.1219].reverse();
-  var kwc = [443,442,453,459,462,472,483,482,479,466,482,478,489,522,514,493,493,480,471,428,389,412,394,404,453,458,443,521,551,544,572,539,569,590,597,572,572,594,569,542,523,531,550,545,523,506,503,499,492,488,489,485,472,455,451,443,454,462,454,432,407,428,427,431,420,421,425,417,413,430,434,431,437,430,431,429,435,425,431,423,416,408,401,419,409,427,441,428,413,413,408,405,381,422,432,441,455,449,439,439,423,450,437,438,446,449,432,430,434,469,453,454,462,478,487,510,496,473,467,445,457,464,466,476,485,467,459,451,419,419,416,439,445,421,421,369,355,342,342,334,338,337,336,374,362,373,386,386,386,386,389,389,389,389,389,402,402,402,402,406].reverse();
-  var t10 = [267,268,273,276,276,279,282,280,271,261,262,260,262,263,265,257,255,254,257,254,254,261,253,248,287,298,298,315,319,317,295,264,259,271,275,268,268,291,289,284,277,279,288,284,272,260,259,253,238,234,234,226,216,197,193,186,186,186,182,183,174,177,172,173,169,169,167,166,166,167,167,168,167,165,164,163,160,162,159,154,149,148,151,153,140,142,141,140,128,128,127,122,101,115,115,117,116,118,114,118,117,136,137,141,138,138,127,124,121,120,121,122,124,126,135,136,136,130,132,119,118,117,119,116,114,119,115,111,104,104,105,126,123,119,122,98,96,93,92,92,94,96,98,108,109,115,105,105,105,105,118,118,118,113,118,118,118,118,118,122].reverse();
+  var vis = [0.3849,0.3697,0.3543,0.3443,0.3458,0.3066,0.3076,0.3078,0.3022,0.296,0.2925,0.2958,0.302,0.339,0.3111,0.3189,0.3172,0.3085,0.3049,0.3044,0.2668,0.2932,0.3034,0.3202,0.3203,0.3108,0.2779,0.2442,0.3084,0.3271,0.2268,0.2689,0.2676,0.2887,0.3403,0.3427,0.3138,0.4221,0.3915,0.2607,0.2633,0.2772,0.3104,0.2963,0.279,0.2547,0.2566,0.2641,0.2522,0.2489,0.2734,0.263,0.3133,0.2995,0.2944,0.3039,0.2902,0.2847,0.2701,0.2604,0.257,0.2466,0.252,0.253,0.2562,0.2556,0.2069,0.2319,0.1932,0.183,0.2075,0.2329,0.214,0.1723,0.188,0.2046,0.1934,0.2055,0.1971,0.1956,0.1647,0.2168,0.2089,0.207,0.1869,0.1992,0.1858,0.1825,0.1807,0.1798,0.1467,0.1546,0.1241,0.1325,0.1713,0.1572,0.1602,0.1963,0.1629,0.1242,0.1195,0.1279,0.1307,0.1332,0.1461,0.158,0.1532,0.1471,0.1367,0.1474,0.1526,0.1566,0.1718,0.1923,0.1696,0.177,0.1685,0.1652,0.1716,0.1631,0.1806,0.1673,0.1841,0.2042,0.2034,0.1812,0.1828,0.1812,0.1508,0.1552,0.1589,0.1649,0.1737,0.1487,0.1453,0.1468,0.138,0.1379,0.1435,0.1031,0.1193,0.1453,0.1317,0.1343,0.1252,0.1091,0.1079,0.1064,0.1065,0.1065,0.1107,0.1145,0.113,0.1121,0.1169,0.1205,0.1165,0.1218,0.1279,0.1353,0.1234,0.122,0.1323,0.1179,0.1222,0.12,0.1219].reverse();
+  var kwc = [395,427,449,450,452,442,443,443,442,453,459,462,472,483,482,479,466,482,478,489,522,514,493,493,480,471,428,389,412,394,404,453,458,443,521,551,544,572,539,569,590,597,572,572,594,569,542,523,531,550,545,523,506,503,499,492,488,489,485,472,455,451,443,454,462,454,432,407,428,427,431,420,421,425,417,413,430,434,431,437,430,431,429,435,425,431,423,416,408,401,419,409,427,441,428,413,413,408,405,381,422,432,441,455,449,439,439,423,450,437,438,446,449,432,430,434,469,453,454,462,478,487,510,496,473,467,445,457,464,466,476,485,467,459,451,419,419,416,439,445,421,421,369,355,342,342,334,338,337,336,374,362,373,386,386,386,386,389,389,389,389,389,402,402,402,402,406].reverse();
+  var t10 = [259,257,256,261,265,264,265,267,268,273,276,276,279,282,280,271,261,262,260,262,263,265,257,255,254,257,254,254,261,253,248,287,298,298,315,319,317,295,264,259,271,275,268,268,291,289,284,277,279,288,284,272,260,259,253,238,234,234,226,216,197,193,186,186,186,182,183,174,177,172,173,169,169,167,166,166,167,167,168,167,165,164,163,160,162,159,154,149,148,151,153,140,142,141,140,128,128,127,122,101,115,115,117,116,118,114,118,117,136,137,141,138,138,127,124,121,120,121,122,124,126,135,136,136,130,132,119,118,117,119,116,114,119,115,111,104,104,105,126,123,119,122,98,96,93,92,92,94,96,98,108,109,115,105,105,105,105,118,118,118,113,118,118,118,118,118,122].reverse();
   var n = vis.length;
   var start = new Date(2023, 9, 2);
   var MON = ["Jan","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"];
@@ -1052,18 +1114,18 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
 
   /* Klicks nach Seite: [Seite heute, Klicks/Monat, bestes Ranking, Platz, Marke] */
   var LP = [
-    ["Linoleum", 355, "linoleumboden", 1],
-    ["Schmutzschleusen", 55, "schmutzschleuse", 4],
-    ["Startseite", 392, "richli bodenbeläge", 1, 1],
-    ["Keramikplatten", 41, "keramikplatten", 4],
-    ["Parkett schleifen & versiegeln", 22, "parkett schleifen", 6],
-    ["Fischgrät & Landhausdiele (Referenz)", 19, "fischgrätparkett", 7],
+    ["Linoleum", 416, "linoleumboden", 1],
+    ["Startseite", 386, "richli bodenbeläge", 1, 1],
+    ["Keramikplatten", 45, "keramikplatten", 4],
+    ["Schmutzschleusen", 39, "schmutzschleuse", 7],
+    ["Parkett schleifen & versiegeln", 38, "parkett schleifen", 6],
+    ["Kautschuk", 16, "kautschuk bodenbelag", 6],
+    ["Holzoptikplatten", 10, "bodenplatten holzoptik", 7],
+    ["Bodenpflege Parkett", 7, "parkett reinigen wolfwil", 2],
     ["Parkett", 6, "parkett luzern", 2],
-    ["Kautschuk", 6, "kautschuk bodenbelag", 6],
-    ["PVC & Vinyl", 6, "vinylböden", 7],
-    ["Bodenpflege Parkett", 5, "parkett schleifen luzern", 1],
-    ["Vorhänge", 5, "vorhang luzern", 1],
-    ["Holzoptikplatten", 3, "holzimitat platten", 5]
+    ["Plattenbeläge", 5, "platten luzern", 1],
+    ["Vorhänge", 4, "vorhang luzern", 1],
+    ["Teppichboden", 4, "teppiche luzern", 5]
   ];
   LP.sort(function(a, b){ return b[1] - a[1]; });
   var lpMax = LP[0][1], lpB = $("lpBody");
@@ -1079,229 +1141,266 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
 
   /* Top-Rankings: [Suchbegriff, Suchen, Platz, Seite heute] */
   var RANK = [
-    ["korkboden luzern",0,1,"https://richli.ch/boden-und-wandbelaege-verlegen/korkboden-korkbelaege-verlegen-luzern/"],
-    ["spannteppich luzern",0,1,"https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
-    ["kautschukboden kindergarten",0,2,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["hotelteppich luzern",0,2,"https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
-    ["linoleumboden schweiz",0,1,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["bodenleger linoleum",0,1,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum bodenbelag kaufen",0,3,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum boden schweiz",0,3,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleumboden kinderzimmer",0,3,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["kautschuk nicht brennbar",0,3,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["parkett ausstellung luzern",0,3,"https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/"],
-    ["schmutzschleusen service",0,3,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["eventteppich luzern",0,3,"https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
-    ["fertigparkett abschleifen und neu versiegeln",0,3,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["bodenbeläge linoleum",0,4,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum bodenbeläge",0,4,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum material",0,4,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum böden",0,4,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum bodenaufbau",0,4,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["bodenaufbau linoleum",0,4,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["weißer linoleumboden",0,4,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["zargenmontage luzern",0,4,"https://richli.ch/"],
-    ["linoleum gewerbliche nutzung",0,4,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["luzern naturstein",0,4,"https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],
-    ["neues pvc",0,4,"https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
-    ["schmutzschleusen aussen",0,4,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["klebeparkett schleifen",0,4,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["schiffsboden versiegeln",0,4,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["boden linoleum",0,5,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum boden kaufen",0,5,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleumboden kaufen",0,5,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum fertigboden",0,5,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum küchenboden",0,5,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum fußboden verlegen",0,5,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleumbelag verlegen",0,5,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["flächenvorhänge für badezimmer",0,5,"https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/boden-und-wandbelaege-verlegen-vorhang-neu-2022-bad/"],
-    ["bodenbelag linoleum",0,6,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum schweiz",0,6,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum fußbodenaufbau detail",0,6,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum fußboden",0,6,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["naturwerkstein bodenbelag",0,6,"https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],
-    ["fischgrät parkett aufbau",0,6,"https://richli.ch/fischgrat-landhausdiele-in-einfamilienhaus/"],
-    ["laminat handwerker",0,6,"https://richli.ch/handwerk-mit-leidenschaft/"],
-    ["parkett nachölen wann",0,6,"https://richli.ch/parkett-grundreinigen-nachoelen/"],
-    ["kautschukboden rolle",0,7,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["aussenplatten keramik",0,7,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["teppich als schmutzschleuse",0,7,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["parkett wellig geschliffen",0,7,"https://richli.ch/parkett-schleifen-neu-oelen/"],
-    ["parkett nachversiegeln",0,7,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["linoleum kaufen schweiz",0,8,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["aus was besteht linoleum",0,8,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum preise schweiz",0,8,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum treppe",0,8,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum mit chlor reinigen",0,8,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleum in alten treppenhäusern",0,8,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["bodenbeläge ebersecken",0,8,"https://richli.ch/"],
-    ["keramik plättli",0,8,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["vinylbeläge preis",0,8,"https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
-    ["was ist linoleum",30,9,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["linoleumboden verlegen",0,9,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["herstellung linoleum",0,9,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["kautschuk boden holzoptik",0,9,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["küchenboden linoleum",0,10,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["fliesen in holzoptik großhändler",0,10,"https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
-    ["linoleumboden",700,1,"Linoleum"],
-    ["richli bodenbeläge",650,1,"Startseite"],
-    ["richli ag",500,1,"Startseite"],
-    ["richli emmenbrücke",30,1,"Startseite"],
-    ["richli",80,1,"Startseite"],
-    ["linolium",40,3,"Linoleum"],
-    ["parkett renovieren",20,3,"Parkett schleifen & versiegeln"],
-    ["parkett schleifen luzern",10,1,"Bodenpflege Parkett"],
-    ["platten luzern",10,1,"Plattenbeläge"],
-    ["vorhang luzern",10,1,"Vorhänge"],
-    ["bodenleger luzern",60,2,"Startseite"],
-    ["parkett luzern",30,2,"Parkett"],
-    ["bodenbeläge luzern",20,2,"Startseite"],
-    ["linoleum",1900,9,"Linoleum"],
-    ["linoleum bodenbelag",1050,6,"Linoleum"],
-    ["linoleum boden",700,5,"Linoleum"],
-    ["schmutzschleuse",600,4,"Schmutzschleusen"],
-    ["fischgrätparkett",550,7,"Referenz Fischgrät"],
-    ["keramikplatten",400,4,"Keramikplatten"],
-    ["parkett schleifen",300,6,"Parkett schleifen & versiegeln"],
-    ["parkett abschleifen",100,7,"Parkett schleifen & versiegeln"],
-    ["bodenplatten keramik",100,7,"Keramikplatten"],
-    ["keramik platten",100,9,"Keramikplatten"],
-    ["vinylböden",100,7,"PVC & Vinyl"],
-    ["linol",100,10,"Linoleum"],
-    ["linoleum kaufen",90,10,"Linoleum"],
-    ["kautschuk bodenbelag",80,6,"Kautschuk"],
-    ["keramische platten",60,8,"Keramikplatten"],
-    ["platten holzoptik",50,9,"Holzoptikplatten"],
-    ["plattenleger luzern",30,6,"Startseite"],
-    ["vorhänge büro",30,4,"Vorhänge Office"],
-    ["platten boden",30,8,"Keramikplatten"],
-    ["vorhänge luzern",20,4,"Vorhänge"],
-    ["holzimitat platten",20,5,"Holzoptikplatten"],
-    ["pvc-boden",20,5,"PVC & Vinyl"],
-    ["geöltes parkett",20,9,"Pflege"],
-    ["parkett nachölen",20,8,"Blog Nachölen"],
-    ["parkett treppe",20,8,"Referenz Treppen"],
-    ["parkettleger luzern",10,5,"Parkett"],
-    ["richli ag emmenbrücke",30,1,"https://richli.ch/"],
-    ["linolboden",10,1,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["richli ag emmen",10,1,"https://richli.ch/"],
-    ["plattenleger emmenbrücke",10,2,"https://richli.ch/"],
-    ["kautschuk bodenbelag eigenschaften",10,2,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["kautschuk bodenbelag kinderzimmer",10,2,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["teppichunterlage für geöltes parkett",10,2,"https://richli.ch/pflege/"],
-    ["hohlstellen parkett",10,2,"https://richli.ch/hohlstellen-bei-parkettboeden-beseitigen/"],
-    ["schmutzschleuse parkett",10,2,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["kautschukboden kinderzimmer",10,2,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["teppichgeschäft luzern",10,2,"https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
-    ["keramische plattenbeläge",10,3,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["kautschuk bodenbelag verlegen",10,3,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["parkett abschleifen und versiegeln",30,4,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["parkettböden schleifen",20,4,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["natursteine luzern",10,4,"https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],
-    ["teppich luzern",10,4,"https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
-    ["naturstein luzern",20,4,"https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],
-    ["boden keramikplatten",10,4,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["boden schleifen und versiegeln",10,4,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["naturkautschuk bodenbelag",10,4,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["professionelle parkettreinigung",10,4,"https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/bodenpflege-parkett/"],
-    ["vinylboden pflegeleicht",10,4,"https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
-    ["parkett schüsselt",10,4,"https://richli.ch/hohlstellen-bei-parkettboeden-beseitigen/"],
-    ["kautschukboden verlegen",10,4,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["kautschuk bodenbelag preise",10,4,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["schmutzschleusenteppich",30,5,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["teppiche luzern",30,5,"https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
-    ["schmutzschleuse aussenbereich",20,5,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["keramikplatten bad",10,5,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["keramikplatten wohnzimmer",10,5,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["kautschukbelag",10,5,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["bodenpflege parkett",10,5,"https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/bodenpflege-parkett/"],
-    ["nasszellen platten",10,5,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["keramikplatten boden",10,5,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["parkett schleifen versiegeln",10,5,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["parkett pflegeanleitung",10,5,"https://richli.ch/pflege/"],
-    ["noppenboden kautschuk",10,5,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["teppich kaufen und verlegen lassen",10,5,"https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
-    ["laminat günstig verlegen lassen",10,5,"https://richli.ch/boden-und-wandbelaege-verlegen/laminat-verlegen-luzern/"],
-    ["synthesekautschuk bodenbelag",10,5,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["parkettboden schleifen",90,6,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["schmutzschleuse eingangsbereich",70,6,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["keramik bodenplatten",70,6,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["büro vorhänge",40,6,"https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/office/"],
-    ["bodenplatten keramik innen",40,6,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["keramikplatten für badezimmer",30,6,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["linol boden",20,6,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["schmutzschleusen teppich nach mass",20,6,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["parkett sanieren",20,6,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["schmutzschleusen teppich",40,6,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["teppich schmutzschleuse",20,6,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["parkett firmen luzern",10,6,"https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/"],
-    ["bodenplatten mit holzstruktur",10,6,"https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
-    ["günstig laminat verlegen",10,6,"https://richli.ch/boden-und-wandbelaege-verlegen/laminat-verlegen-luzern/"],
-    ["granit luzern",10,6,"https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],
-    ["fußböden pvc",10,6,"https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
-    ["schmutzschleusen nach mass",10,6,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["boden und wandplatten",10,6,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["schleusen teppich",10,6,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["schmutzschleuse innen",10,6,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["parkettboden abschleifen und versiegeln",10,6,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["holzboden nachölen",10,6,"https://richli.ch/parkett-grundreinigen-nachoelen/"],
-    ["treppen parkett",10,6,"https://richli.ch/referenz/treppen-aus-parkett/"],
-    ["badezimmer keramikplatten",10,6,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["schmutzschleuse teppich",600,7,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["bodenplatten holzoptik",100,7,"https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
-    ["bodenplatten holzoptik innen",20,7,"https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
-    ["platten holzoptik innen",20,7,"https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
-    ["schmutzschleuse auf mass",20,7,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["parkett neu versiegeln",10,7,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["keramische wandplatten",10,7,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["parkettboden schleifen und versiegeln",10,7,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["schmutzschleusen schweiz",10,7,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["kautschukboden wohnbereich",10,7,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["keramikplatte bad",10,7,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["plättli in holzoptik",10,7,"https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
-    ["vorhang für büro",10,7,"https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/office/"],
-    ["plättli boden",10,7,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["wand keramikplatten",10,7,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["holzboden abschleifen und versiegeln",10,7,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["versiegeln parkett",10,7,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["parkett professionell reinigen",10,7,"https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/bodenpflege-parkett/"],
-    ["naturstein innen",10,7,"https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],
-    ["parkett stellenweise abschleifen",10,7,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["vinyl kautschuk",10,7,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["parkettschleifen",50,8,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["plattenboden holzoptik",40,8,"https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
-    ["keramik boden",30,8,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["kautschuk boden",20,8,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["treppe parkett",10,8,"https://richli.ch/referenz/treppen-aus-parkett/"],
-    ["kautschuk bodenbelag außenbereich",10,8,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["boden plättli",10,8,"https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
-    ["parkett punktuell versiegeln",10,8,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["pirelli bodenbelag",10,8,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["parkett selber bürsten",10,8,"https://richli.ch/parkett-schleifen-buersten-neu-oelen/"],
-    ["kautschuk kaufen",10,8,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["bodenbeläge kriens",10,8,"https://richli.ch/"],
-    ["laminat verlegen günstig",10,8,"https://richli.ch/boden-und-wandbelaege-verlegen/laminat-verlegen-luzern/"],
-    ["kautschuk bodenbelag hersteller",10,8,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["geölter parkett",40,9,"https://richli.ch/pflege/"],
-    ["pirelli boden",40,9,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
-    ["platten in holzoptik",30,9,"https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
-    ["schmutzschleuse nach mass",20,9,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["lino boden",10,9,"https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
-    ["plättli holzoptik",10,9,"https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
-    ["vinyl bodenbelag günstig",10,9,"https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
-    ["plattenboden in holzoptik",10,9,"https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
-    ["fußböden vinyl",10,9,"https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
-    ["parkett teilweise abschleifen",10,9,"https://richli.ch/parkett-schleifen-buersten-neu-oelen/"],
-    ["büro vorhang",30,10,"https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/office/"],
-    ["bodenbeläge vinyl",30,10,"https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
-    ["unterlagsböden luzern",10,10,"https://richli.ch/"],
-    ["pvc bodenbeläge schweiz",10,10,"https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
-    ["schmutzschleusenteppich schweiz",10,10,"https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
-    ["parkett versiegeln wartezeit",10,10,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["pflegeanleitung parkett geölt",10,10,"https://richli.ch/pflege/"],
-    ["parkett abschleifen und versiegeln dauer",10,10,"https://richli.ch/parkett-schleifen-versiegeln/"],
-    ["kautschuk bodenbeläge",10,10,"https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"]]
-    .sort(function(a, b){ return a[2] - b[2] || b[1] - a[1]; });
+    ["richli bodenbeläge", 650, 1, "https://richli.ch/"],
+    ["linoleumboden", 600, 1, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["richli ag", 500, 1, "https://richli.ch/"],
+    ["richli", 80, 1, "https://richli.ch/"],
+    ["bodenleger luzern", 60, 1, "https://richli.ch/"],
+    ["richli ag emmenbrücke", 30, 1, "https://richli.ch/"],
+    ["richli emmenbrücke", 30, 1, "https://richli.ch/"],
+    ["linoleumböden", 20, 1, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["vorhang luzern", 0, 1, "https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/"],
+    ["linolboden", 0, 1, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linoleumboden schweiz", 0, 1, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["parkett schleifen luzern", 0, 1, "https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/bodenpflege-parkett/"],
+    ["linolium boden", 0, 1, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["richli ag emmen", 0, 1, "https://richli.ch/"],
+    ["platten luzern", 0, 1, "https://richli.ch/boden-und-wandbelaege-verlegen/plattenbelaege/"],
+    ["bodenleger linoleum", 0, 1, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["exklusive holzböden", 0, 1, "https://richli.ch/woodlife-richli/"],
+    ["linoleumboden kinderzimmer", 0, 1, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["spannteppich luzern", 0, 1, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
+    ["parkett luzern", 30, 2, "https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/"],
+    ["parkett reinigen wolfwil", 20, 2, "https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/bodenpflege-parkett/"],
+    ["plattenleger emmenbrücke", 0, 2, "https://richli.ch/"],
+    ["parkettboden schleifen und versiegeln", 0, 2, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["linoleum bodenaufbau", 0, 2, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["boden schleifen und versiegeln", 0, 2, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["hohlstellen parkett", 0, 2, "https://richli.ch/hohlstellen-bei-parkettboeden-beseitigen/"],
+    ["schmutzschleuse parkett", 0, 2, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["kautschukboden kinderzimmer", 0, 2, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["teppichgeschäft luzern", 0, 2, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
+    ["hotelteppich luzern", 0, 2, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
+    ["linoleum bodenbeläge", 100, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["parkett schleifen und versiegeln", 40, 3, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["linoleum böden", 0, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linoleum bodenbelag kaufen", 0, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["parkettleger luzern", 0, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/"],
+    ["keramische plattenbeläge", 0, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["kautschukboden verlegen", 0, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["laminat günstig verlegen lassen", 0, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/laminat-verlegen-luzern/"],
+    ["kautschuk nicht brennbar", 0, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["korkboden luzern", 0, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/korkboden-korkbelaege-verlegen-luzern/"],
+    ["linoleumboden vorarlberg", 0, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["schmutzschleusen service", 0, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["eventteppich luzern", 0, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
+    ["parkett produktion china", 0, 3, "https://richli.ch/parkett-aus-china-wird-teurer/"],
+    ["isp merkblatt nr 27", 0, 3, "https://richli.ch/wp-content/uploads/2020/12/ISP-Merkblatt-Nr.-27-Parkett-und-das-Raumklima.pdf"],
+    ["keramikplatten", 400, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["bodenbeläge linoleum", 200, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linoleum schweiz", 50, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["keramikplatten für badezimmer", 20, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["linoleum material", 20, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["bodenbeläge luzern", 20, 4, "https://richli.ch/"],
+    ["vorhänge luzern", 20, 4, "https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/"],
+    ["keramikplatten wohnzimmer", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["natursteine luzern", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],
+    ["laminat verlegen lassen", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/laminat-verlegen-luzern/"],
+    ["bodenleger lehrstellen", 0, 4, "https://richli.ch/lernende/"],
+    ["boden keramikplatten", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["parkett abschleifen und neu versiegeln", 0, 4, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["lehrstelle parkettleger", 0, 4, "https://richli.ch/lernende/"],
+    ["kautchuk", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["lineol boden", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["kauschuk", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["bodenaufbau linoleum", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["naturkautschuk bodenbelag", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["professionelle parkettreinigung", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/bodenpflege-parkett/"],
+    ["kautschug", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["parkettboden abschleifen und versiegeln", 0, 4, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["parkett schleifen versiegeln", 0, 4, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["vinylboden pflegeleicht", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
+    ["kautschuk bodenbelag verlegen", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["linoleum boden schweiz", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["parkett schüsselt", 0, 4, "https://richli.ch/hohlstellen-bei-parkettboeden-beseitigen/"],
+    ["kautschuk bodenbelag hersteller", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["zargenmontage luzern", 0, 4, "https://richli.ch/"],
+    ["parkett ausstellung luzern", 0, 4, "https://richli.ch/ausstellung-bodenbelaege-vorhang-luzern/"],
+    ["kautschukboden kindergarten", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["luzern naturstein", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],
+    ["neues pvc", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
+    ["parkett aus china schadstoffe", 0, 4, "https://richli.ch/parkett-aus-china-wird-teurer/"],
+    ["klebeparkett schleifen", 0, 4, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["schiffsboden versiegeln", 0, 4, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["linoleum bodenbelag", 950, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linoleum boden", 750, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["bodenbelag linoleum", 550, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["jumbo linoleum", 200, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["plattenleger luzern", 40, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/plattenbelaege/"],
+    ["teppiche luzern", 30, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
+    ["boden linoleum", 30, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["kautschukbelag", 20, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["steinplatten holzoptik innen", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["teppich luzern", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
+    ["nasszellen platten", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["lenolium", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["granit luzern", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],
+    ["linoleum boden kaufen", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["isp parquet", 0, 5, "https://richli.ch/wp-content/uploads/2020/12/ISP-Merkblatt-Nr.-27-Parkett-und-das-Raumklima.pdf"],
+    ["kautschuk bodenbelag kinderzimmer", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["keramikplatten boden", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["linoleum küchenboden", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["wand keramikplatten", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["linoleum fußboden", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["parkett pflegeanleitung", 0, 5, "https://richli.ch/pflege/"],
+    ["naturstein innen", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],
+    ["exklusive fliesen in holzoptik", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["linoleumbelag verlegen", 0, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["industrieparkett löst sich", 0, 5, "https://richli.ch/hohlstellen-bei-parkettboeden-beseitigen/"],
+    ["parkett schleifen", 300, 6, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["parkettboden schleifen", 90, 6, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["kautschuk bodenbelag", 80, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["büro vorhänge", 40, 6, "https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/office/"],
+    ["bodenleger firmen", 40, 6, "https://richli.ch/"],
+    ["bodenplatten keramik innen", 30, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["vorhänge büro", 30, 6, "https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/office/"],
+    ["linol boden", 20, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["parkettböden schleifen", 20, 6, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["schmutzschleusen teppich nach mass", 20, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["parkett sanieren", 20, 6, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["holzimitat platten", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["parkett firmen luzern", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/"],
+    ["bodenplatten mit holzstruktur", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["kautschuk bodenbelag eigenschaften", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["vinyl bodenbeläge gesundheit", 0, 6, "https://richli.ch/sind-pvc-boeden-oekologisch/"],
+    ["vinyl pvc", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
+    ["schmutzschleusen nach mass", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["boden und wandplatten", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["schleusen teppich", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["julien wisard", 0, 6, "https://richli.ch/film/"],
+    ["carpetland luzern", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
+    ["linoelum", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["holzboden nachölen", 0, 6, "https://richli.ch/parkett-grundreinigen-nachoelen/"],
+    ["treppen parkett", 0, 6, "https://richli.ch/referenz/treppen-aus-parkett/"],
+    ["badezimmer keramikplatten", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["vorhänge büroräume", 0, 6, "https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/office/"],
+    ["kautschuk boden holzoptik", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["linoleum fußboden verlegen", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linoleum gewerbliche nutzung", 0, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["fischgrät parkett aufbau", 0, 6, "https://richli.ch/fischgrat-landhausdiele-in-einfamilienhaus/"],
+    ["laminat handwerker", 0, 6, "https://richli.ch/handwerk-mit-leidenschaft/"],
+    ["parkett nachölen wann", 0, 6, "https://richli.ch/parkett-grundreinigen-nachoelen/"],
+    ["parkett schleifen herford", 0, 6, "https://richli.ch/parkett-schleifen-buersten-neu-oelen/"],
+    ["fertigparkett abschleifen und neu versiegeln", 0, 6, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["linoleum", 1850, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["schmutzschleuse", 600, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["böden schleifen", 100, 7, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["bodenplatten keramik", 100, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["parkett abschleifen", 100, 7, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["bodenplatten holzoptik", 100, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["linolium", 40, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["parkett abschleifen und versiegeln", 30, 7, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["bodenleger firma", 20, 7, "https://richli.ch/"],
+    ["bodenplatten holzoptik innen", 20, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["platten holzoptik innen", 20, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["schmutzschleuse auf mass", 20, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["keramikplatten bad", 20, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["vorhang für büro", 20, 7, "https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/office/"],
+    ["thomas richli", 0, 7, "https://richli.ch/team-richli/"],
+    ["parkett neu versiegeln", 0, 7, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["schmutzschleusen schweiz", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["kautschukboden wohnbereich", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["keramikplatte bad", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["günstig laminat verlegen", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/laminat-verlegen-luzern/"],
+    ["linoleum fußbodenaufbau detail", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linoleumboden kaufen", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["lineleum", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["plättli in holzoptik", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["plättli boden", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["treppen aus parkett", 0, 7, "https://richli.ch/referenz/treppen-aus-parkett/"],
+    ["fußboden naturstein", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],
+    ["teppich kaufen und verlegen lassen", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],
+    ["vinyl kautschuk", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["bodenbelag fliesen holzoptik", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["synthesekautschuk bodenbelag", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["schmutzschleuse teppich nach mass", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["linoleum fertigboden", 0, 7, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["parkett wellig geschliffen", 0, 7, "https://richli.ch/parkett-schleifen-neu-oelen/"],
+    ["parkett nachversiegeln", 0, 7, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["schmutzschleuse teppich", 600, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["keramik platten", 100, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["keramische platten", 60, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["vorhänge für schlafzimmer", 50, 8, "https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/schlafzimmer/"],
+    ["platten holzoptik", 50, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["parkettschleifen", 50, 8, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["plattenboden holzoptik", 40, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["keramik boden", 30, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["teppich schmutzschleuse", 30, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["schmutzschleuse nach mass", 30, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["parkett nachölen", 20, 8, "https://richli.ch/parkett-grundreinigen-nachoelen/"],
+    ["parkett treppe", 20, 8, "https://richli.ch/referenz/treppen-aus-parkett/"],
+    ["projektleiter bodenbeläge", 20, 8, "https://richli.ch/projektleiter-fuer-plattenarbeiten/"],
+    ["linoleum kaufen schweiz", 20, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["kautschuk boden", 20, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["treppe parkett", 0, 8, "https://richli.ch/referenz/treppen-aus-parkett/"],
+    ["aus was besteht linoleum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["boden plättli", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["linileum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["plattenboden in holzoptik", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["bodenplatten innen", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["parket schleifen", 0, 8, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["linoleum preise schweiz", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linoleom", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["pirelli bodenbelag", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["parkett selber bürsten", 0, 8, "https://richli.ch/parkett-schleifen-buersten-neu-oelen/"],
+    ["linoleum treppe", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["kautschuk kaufen", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["linoleu", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linolenum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["lynoleum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linuleum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["lineolum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["lineoleum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["lioleum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["bodenbeläge kriens", 0, 8, "https://richli.ch/"],
+    ["lenoleum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linolum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["inoleum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["lonoleum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linoleoum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["lineolium", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linoeum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linoleum mit chlor reinigen", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["kautschukboden preis", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["linoneum", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["linelium", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["parkett stellenweise abschleifen", 0, 8, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["kautschuk bodenbelag preise", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["bodenbeläge ebersecken", 0, 8, "https://richli.ch/"],
+    ["keramik plättli", 0, 8, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["parkett versiegeln", 100, 9, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["pirelli boden", 40, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["platten in holzoptik", 30, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["kautschukboden", 30, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["geöltes parkett", 20, 9, "https://richli.ch/pflege/"],
+    ["lino boden", 20, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["plättli holzoptik", 0, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["pvc böden", 0, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
+    ["vinyl bodenbelag günstig", 0, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
+    ["naturstein innenbereich", 0, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],
+    ["naturstein bodenbelag innen", 0, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],
+    ["fußböden vinyl", 0, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
+    ["herstellung linoleum", 0, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["noppenboden kautschuk", 0, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"],
+    ["korkboden aurich", 0, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/korkboden-korkbelaege-verlegen-luzern/"],
+    ["teppich als schmutzschleuse", 0, 9, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["linoleum kaufen", 90, 10, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["büro vorhang", 30, 10, "https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/office/"],
+    ["bodenleger efz", 20, 10, "https://richli.ch/lernende/"],
+    ["platten holzoptik außenbereich", 0, 10, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"],
+    ["gimmermee rothenburg", 0, 10, "https://richli.ch/referenz/ueberbauung-gimmermee-rothenburg/"],
+    ["unterlagsböden luzern", 0, 10, "https://richli.ch/"],
+    ["keramik bodenplatten preise", 0, 10, "https://richli.ch/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"],
+    ["pvc bodenbeläge schweiz", 0, 10, "https://richli.ch/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"],
+    ["schmutzschleusenteppich schweiz", 0, 10, "https://richli.ch/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"],
+    ["pflegeanleitung parkett geölt", 0, 10, "https://richli.ch/pflege/"],
+    ["parkett abschleifen und versiegeln dauer", 0, 10, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["bodenleger weiterbildung", 0, 10, "https://richli.ch/lernende/"],
+    ["versiegeln parkett", 0, 10, "https://richli.ch/parkett-schleifen-versiegeln/"],
+    ["laminat verlegen günstig", 0, 10, "https://richli.ch/boden-und-wandbelaege-verlegen/laminat-verlegen-luzern/"],
+    ["weißer linoleumboden", 0, 10, "https://richli.ch/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"],
+    ["fliesen in holzoptik großhändler", 0, 10, "https://richli.ch/boden-und-wandbelaege-verlegen/holzoptikplatten/"]
+  ];
   var BW = "https://richli.ch/boden-und-wandbelaege-verlegen/";
   var URLS = {
     "Linoleum": BW + "linoleum-teppich-linoleumboden-verlegen/",
@@ -1328,7 +1427,7 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
     return '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(path) + '</a>';
   }
   /* Alle Rankings mit «Luzern», Suchen 0 = unter 10 */
-  var LU = [["vorhang luzern",10,1,"https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/"],["parkett schleifen luzern",10,1,"https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/bodenpflege-parkett/"],["platten luzern",10,1,"https://richli.ch/boden-und-wandbelaege-verlegen/plattenbelaege/"],["korkboden luzern",0,1,"https://richli.ch/boden-und-wandbelaege-verlegen/korkboden-korkbelaege-verlegen-luzern/"],["spannteppich luzern",0,1,"https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],["bodenleger luzern",60,2,"https://richli.ch/"],["parkett luzern",30,2,"https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/"],["bodenbeläge luzern",20,2,"https://richli.ch/"],["teppichgeschäft luzern",10,2,"https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],["hotelteppich luzern",0,2,"https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],["parkett ausstellung luzern",0,3,"https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/"],["eventteppich luzern",0,3,"https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],["vorhänge luzern",20,4,"https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/"],["naturstein luzern",20,4,"https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],["natursteine luzern",10,4,"https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],["teppich luzern",10,4,"https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],["zargenmontage luzern",0,4,"https://richli.ch/"],["luzern naturstein",0,4,"https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],["teppiche luzern",30,5,"https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"],["parkettleger luzern",10,5,"https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/"],["plattenleger luzern",30,6,"https://richli.ch/"],["parkett firmen luzern",10,6,"https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/"],["granit luzern",10,6,"https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"],["unterlagsböden luzern",10,10,"https://richli.ch/"]];
+  var LU = [["bodenleger luzern", 60, 1, "https://richli.ch/"], ["vorhang luzern", 10, 1, "https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/"], ["parkett schleifen luzern", 10, 1, "https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/bodenpflege-parkett/"], ["platten luzern", 10, 1, "https://richli.ch/boden-und-wandbelaege-verlegen/plattenbelaege/"], ["spannteppich luzern", 0, 1, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"], ["parkett luzern", 30, 2, "https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/"], ["teppichgeschäft luzern", 10, 2, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"], ["hotelteppich luzern", 0, 2, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"], ["parkettleger luzern", 10, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/"], ["korkboden luzern", 0, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/korkboden-korkbelaege-verlegen-luzern/"], ["eventteppich luzern", 0, 3, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"], ["bodenbeläge luzern", 20, 4, "https://richli.ch/"], ["vorhänge luzern", 20, 4, "https://richli.ch/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/"], ["natursteine luzern", 10, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"], ["zargenmontage luzern", 0, 4, "https://richli.ch/"], ["parkett ausstellung luzern", 0, 4, "https://richli.ch/ausstellung-bodenbelaege-vorhang-luzern/"], ["luzern naturstein", 0, 4, "https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"], ["plattenleger luzern", 40, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/plattenbelaege/"], ["teppiche luzern", 30, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"], ["teppich luzern", 10, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"], ["granit luzern", 10, 5, "https://richli.ch/boden-und-wandbelaege-verlegen/natursteine-luzern/"], ["parkett firmen luzern", 10, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/"], ["carpetland luzern", 10, 6, "https://richli.ch/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"], ["unterlagsböden luzern", 10, 10, "https://richli.ch/"]];
   function renderRank(max){
     var rows = max === "lu" ? LU : RANK.filter(function(r){ return r[2] <= max; });
     var rb = $("rankBody"); if (rb) rb.innerHTML = rows.map(function(r){ return '<tr><td>' + esc(r[0]) + '</td><td class="n">' + (r[1] ? fmt(r[1]) : '< 10') + '</td><td class="r">' + posPill(r[2]) + '</td><td class="url">' + urlLink(r[3]) + '</td></tr>'; }).join("");
@@ -1350,8 +1449,8 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
   });
 
   /* ---------- 2 Backlinks: [Website, Art, Domains (mind.), Links, Seiten] ---------- */
-  /* Sichtbarkeit Mitbewerber (Sistrix ch, 19.10.2026): [Domain, Art, Sichtbarkeitsindex, Top-10-Suchbegriffe] */
-  var VC = [["holzpunkt-parkett.ch","Parkett, Ausstellung Zug, Shop",0.99,1116],["schnyder-parkett.ch","Parkett, gleiches Gebiet",0.46,647],["grafparkett.ch","Parkett",0.42,696],["richli.ch","",0.31,267],["spiller.ch","Parkett, Bodenbeläge",0.16,65],["faeh-parkett.ch","Parkett, Luzern",0.01,10]];
+  /* Sichtbarkeit Mitbewerber (Sistrix ch, 7.12.2026): [Domain, Art, Sichtbarkeitsindex, Top-10-Suchbegriffe] */
+  var VC = [["holzpunkt-parkett.ch","Parkett, Ausstellung Zug, Shop",0.94,1085],["schnyder-parkett.ch","Parkett, gleiches Gebiet",0.62,717],["grafparkett.ch","Parkett",0.41,722],["richli.ch","",0.38,259],["spiller.ch","Parkett, Bodenbeläge",0.17,63],["faeh-parkett.ch","Parkett, Luzern",0.03,8]];
   var vb = $("visBody");
   if (vb) vb.innerHTML = VC.map(function(r){
     var me = r[0] === "richli.ch";
@@ -1801,36 +1900,33 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
 
   /* ---------- Keyword-Cluster: Themen nach Suchvolumen (Daten aus P, Menü aus V.A) ---------- */
   (function(){
+    var KCD = window.SM_KC || {pages:{}, areas:[]}; var PP = KCD.pages;
     var GEW = {"Parkett":"65 % mit Böden", "Bodenbeläge":"65 % mit Parkett", "Platten & Naturstein":"30 %", "Vorhänge":"5 %", "Ratgeber":"unterstützt alle Bereiche"};
-    var COL = {"Parkett":"oak", "Bodenbeläge":"oak", "Platten & Naturstein":"slate", "Vorhänge":"sage", "Ratgeber":"mut"};
+    var COL = {"Parkett":"oak", "Platten & Naturstein":"slate", "Bodenbeläge":"oak", "Vorhänge":"sage", "Geschäftskunden":"slate", "Über uns":"mut", "Ratgeber":"mut"};
     function nf(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, "'"); }
-    function nv(n){ return n ? nf(n) : "–"; }
-    function vol(id){ var p = P[id]; return p && p[3] ? p[3] : 0; }
-    var src = V.A.main.slice(0, 4).concat([RG]);
-    var AREAS = src.map(function(m){
-      var seen = {}, groups = [];
-      m.cols.forEach(function(c){
-        var ids = c[1].filter(function(id){ if (seen[id] || !P[id]) return false; seen[id] = 1; return true; });
-        if (ids.length) groups.push([c[0], ids]);
-      });
-      var ids = [].concat.apply([], groups.map(function(g){ return g[1]; }));
-      var total = vol(m.hub) + ids.reduce(function(s, id){ return s + vol(id); }, 0);
-      return {label: m.label, hub: m.hub, groups: groups, ids: ids, total: total};
+    function nv(n){ return n ? nf(n) : ""; }
+    function vol(id){ var p = PP[id]; return p && p[3] ? p[3] : 0; }
+    var AREAS = KCD.areas.map(function(m){
+      var ov = m.groups.filter(function(g){ return g[0] === "Übersicht"; })[0];
+      var gs = m.groups.filter(function(g){ return g[0] !== "Übersicht"; });
+      var hb = ov && ov[1].length ? ov[1][0] : null;
+      var ids = [].concat.apply([], gs.map(function(g){ return g[3] ? [g[3]].concat(g[1]) : g[1]; })).concat(ov ? ov[1].slice(1) : []);
+      return {label: m.label, hub: hb, groups: gs, ids: ids, total: ids.reduce(function(s, id){ return s + vol(id); }, hb ? vol(hb) : 0)};
     });
     var ROWS = [];
     AREAS.forEach(function(a){
-      (P[a.hub] ? [a.hub] : []).concat(a.ids).forEach(function(id){ ROWS.push({id: id, area: a.label, v: vol(id)}); });
+      (PP[a.hub] ? [a.hub] : []).concat(a.ids).forEach(function(id){ ROWS.push({id: id, area: a.label, v: vol(id)}); });
     });
     ROWS.sort(function(x, y){ return y.v - x.v; });
 
-    function kwHtml(id){ return P[id][2] ? '<div class="kc-kw">' + P[id][2].split(" · ").map(function(k){ return '<span>' + esc(k) + '</span>'; }).join("") + '</div>' : ''; }
+    function kwHtml(id){ return PP[id][2] ? '<div class="kc-kw">' + PP[id][2].split(" · ").map(function(k){ return '<span>' + esc(k) + '</span>'; }).join("") + '</div>' : ''; }
 
     /* 1 Bereiche */
     var maxA = Math.max.apply(null, AREAS.map(function(a){ return a.total; }));
     var sumA = AREAS.reduce(function(s, a){ return s + a.total; }, 0);
     var ab = $("kcAreas");
     if (ab) ab.innerHTML = AREAS.slice().sort(function(x, y){ return y.total - x.total; }).map(function(a){
-      return '<div class="kc-area"><div><b>' + esc(a.label) + '</b><small>' + (a.ids.length + (P[a.hub] ? 1 : 0)) + ' Seiten · Gewichtung Richli: ' + esc(GEW[a.label]) + '</small></div>' +
+      return '<div class="kc-area"><div><b>' + esc(a.label) + '</b><small>' + (a.ids.length + (PP[a.hub] ? 1 : 0)) + ' Seiten · Gewichtung Richli: ' + esc(GEW[a.label]) + '</small></div>' +
         '<div class="track"><div class="fill ' + COL[a.label] + '" style="width:' + Math.max(1.5, a.total / maxA * 100).toFixed(1) + '%"></div></div>' +
         '<div class="v">' + nf(a.total) + '<small>' + Math.round(a.total / sumA * 100) + ' % der Suchen</small></div></div>';
     }).join("");
@@ -1841,45 +1937,57 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
       var box = $("kcInfo"); if (!box) return;
       box.hidden = !id;
       if (!id){ box.innerHTML = ''; return; }
-      box.innerHTML = '<h4>' + esc(P[id][0]) + '</h4><div class="big">' + nv(vol(id)) + '</div><p class="note">Suchen pro Monat</p>' + kwHtml(id);
+      box.innerHTML = '<h4>' + esc(PP[id][0]) + '</h4><div class="big">' + nv(vol(id)) + '</div><p class="note">Suchen pro Monat</p>' + kwHtml(id);
     }
     function mapSvg(){
       /* Mindmap: Bereich in der Mitte, Themengruppen links und rechts, Seiten als lesbare Liste aussen */
-      var a = AREAS[cur], W = 1440, cx = 720, ROW = 34, GAP = 22;
+      var a = AREAS[cur], W = 1800, cx = 900, ROW = 46, GAP = 26;
       var maxV = Math.max.apply(null, a.ids.map(vol).concat([1]));
-      function rad(v){ return 4 + 13 * Math.sqrt(v / maxV); }
+      function rad(v){ return v ? 3.5 + 18.5 * Math.pow(v / maxV, 0.8) : 2.5; }
       function f(x){ return x.toFixed(1); }
       /* Gruppen ausgewogen auf zwei Seiten verteilen, Reihenfolge bleibt */
       var half = a.ids.length / 2, side = [[], []], cnt = 0;
       var sz = [0, 0], pick = {};
       a.groups.map(function(g, i){ return i; }).sort(function(x, y){ return a.groups[y][1].length - a.groups[x][1].length; })
         .forEach(function(i){ var k = sz[0] <= sz[1] ? 0 : 1; pick[i] = k; sz[k] += a.groups[i][1].length; });
+      if (a.label === "Ratgeber" && a.groups.length === 2) pick = {0: 0, 1: 1};
       a.groups.forEach(function(g, i){ side[pick[i]].push(g); });
       function h(gs){ return gs.reduce(function(t, g){ return t + g[1].length * ROW; }, 0) + Math.max(0, gs.length - 1) * GAP; }
       var H = Math.max(h(side[0]), h(side[1]), 200) + 60, cy = H / 2;
       var lines = "", nodes = "", labels = "";
       side.forEach(function(gs, si){
-        var dir = si ? 1 : -1, y = (H - h(gs)) / 2 + ROW / 2, gx = cx + dir * 170, px = cx + dir * 310;
+        var dir = si ? 1 : -1, y = (H - h(gs)) / 2 + ROW / 2, hasSub = a.groups.some(function(g){ return g[2]; }), gx = cx + dir * 215, px = cx + dir * (hasSub ? 470 : 360);
         gs.forEach(function(g){
           var y0 = y;
           g[1].forEach(function(id){
             var v = vol(id), rd = rad(v);
-            var t = P[id][0].length > 36 ? P[id][0].slice(0, 35) + "…" : P[id][0];
-            nodes += '<g class="nd ' + COL[a.label] + '" tabindex="0" role="button" aria-pressed="' + (sel === id) + '" data-id="' + id + '" aria-label="' + esc(P[id][0]) + ', ' + nf(v) + ' Suchen"><circle cx="' + px + '" cy="' + f(y) + '" r="' + f(rd) + '"/>' +
-              '<text style="text-anchor:' + (si ? "start" : "end") + '" x="' + (px + dir * 22) + '" y="' + f(y + 6) + '">' + esc(t) + ' <tspan class="vv">' + nv(v) + '</tspan></text><title>' + esc(P[id][0]) + ': ' + nf(v) + '</title></g>';
+            var t = PP[id][0];
+            nodes += '<g class="nd ' + COL[a.label] + '" tabindex="0" role="button" aria-pressed="' + (sel === id) + '" data-id="' + id + '" aria-label="' + esc(PP[id][0]) + '"><circle cx="' + px + '" cy="' + f(y) + '" r="' + f(rd) + '"/>' +
+              '<text style="text-anchor:' + (si ? "start" : "end") + '" x="' + (px + dir * (rd + 12)).toFixed(1) + '" y="' + f(y + 6) + '">' + esc(t) + ' <tspan class="vv">' + nv(v) + '</tspan></text><title>' + esc(PP[id][0]) + '</title></g>';
             y += ROW;
           });
           var gy = (y0 + y - ROW) / 2;
           lines += '<path class="lk g" d="M' + cx + ' ' + f(cy) + 'C' + (cx + dir * 140) + ' ' + f(cy) + ' ' + (gx - dir * 110) + ' ' + f(gy) + ' ' + gx + ' ' + f(gy) + '"/>';
-          g[1].forEach(function(id, k){
-            var yy = y0 + k * ROW;
-            lines += '<path class="lk" d="M' + gx + ' ' + f(gy) + 'C' + (gx + dir * 70) + ' ' + f(gy) + ' ' + (px - dir * 70) + ' ' + f(yy) + ' ' + px + ' ' + f(yy) + '"/>';
-          });
-          labels += '<g class="grp"><circle cx="' + gx + '" cy="' + f(gy) + '" r="7"/><text class="gt" x="' + gx + '" y="' + f(gy - 14) + '">' + esc(g[0]) + '</text></g>';
+          function leaf(x0, y0_, yy){ lines += '<path class="lk" d="M' + x0 + ' ' + f(y0_) + 'C' + (x0 + dir * 70) + ' ' + f(y0_) + ' ' + (px - dir * 70) + ' ' + f(yy) + ' ' + px + ' ' + f(yy) + '"/>'; }
+          if (g[2]){
+            var kk = 0;
+            g[2].forEach(function(sg){
+              var ys = sg[1].map(function(){ return y0 + (kk++) * ROW; });
+              if (!sg[0]){ ys.forEach(function(yy){ leaf(gx, gy, yy); }); return; }
+              var sx = gx + dir * 135, sy = (ys[0] + ys[ys.length - 1]) / 2;
+              lines += '<path class="lk g" d="M' + gx + ' ' + f(gy) + 'C' + (gx + dir * 60) + ' ' + f(gy) + ' ' + (sx - dir * 60) + ' ' + f(sy) + ' ' + sx + ' ' + f(sy) + '"/>';
+              ys.forEach(function(yy){ leaf(sx, sy, yy); });
+              var w = sg[0].split(" "), m = Math.ceil(w.length / 2), lab = sg[0].length > 16 && w.length > 1 ? esc(w.slice(0, m).join(" ")) + '<tspan x="' + sx + '" dy="20">' + esc(w.slice(m).join(" ")) + '</tspan>' : esc(sg[0]);
+              labels += '<g class="grp sub"><circle cx="' + sx + '" cy="' + f(sy) + '" r="5"/><text class="gt gs" x="' + sx + '" y="' + f(sy - (sg[0].length > 16 && w.length > 1 ? 32 : 12)) + '">' + lab + '</text></g>';
+            });
+          } else {
+            g[1].forEach(function(id, k){ leaf(gx, gy, y0 + k * ROW); });
+          }
+          labels += '<g class="grp"><circle cx="' + gx + '" cy="' + f(gy) + '" r="7"/>' + (function(){ var t = g[0], w = t.split(" "); if (t.length <= 20 || w.length < 2) return '<text class="gt" x="' + gx + '" y="' + f(gy - 14) + '">' + esc(t) + '</text>'; var m = Math.ceil(w.length / 2), l1 = w.slice(0, m).join(" "), l2 = w.slice(m).join(" "); return '<text class="gt" x="' + gx + '" y="' + f(gy - 38) + '">' + esc(l1) + '<tspan x="' + gx + '" dy="22">' + esc(l2) + '</tspan></text>'; })() + '</g>';
           y += GAP;
         });
       });
-      var hub = '<g class="hub nd" tabindex="0" role="button" data-id="" aria-label="' + esc(a.label) + ' Übersicht"><circle cx="' + cx + '" cy="' + f(cy) + '" r="74"/><text x="' + cx + '" y="' + f(cy - 4) + '">' + esc(a.label.length > 14 ? a.label.split(" ")[0] : a.label) + '</text><text class="hv" x="' + cx + '" y="' + f(cy + 20) + '">' + nf(a.total) + '</text></g>';
+      var hub = '<g class="hub nd" tabindex="0" role="button" data-id="' + esc(a.hub || "") + '" aria-label="' + esc(a.label) + ' Übersicht"><circle cx="' + cx + '" cy="' + f(cy) + '" r="74"/>' + (a.hub && PP[a.hub] && / Luzern$/.test(PP[a.hub][0]) ? '<text x="' + cx + '" y="' + f(cy - 2) + '">' + esc(a.label.length > 14 ? a.label.split(" ")[0] : a.label) + '</text><text class="hl" x="' + cx + '" y="' + f(cy + 22) + '">(Luzern)</text>' : '<text x="' + cx + '" y="' + f(cy + 7) + '">' + esc(a.label.length > 14 ? a.label.split(" ")[0] : a.label) + '</text>') + '</g>';
       return '<svg class="kc-svg" viewBox="0 0 ' + W + ' ' + f(H) + '" role="img" aria-label="Cluster-Karte ' + esc(a.label) + '">' + lines + labels + nodes + hub + '</svg>';
     }
     function renderMap(){
@@ -1918,9 +2026,9 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
       var more = $("kcMore"), cut = !allRows && rows.length > 20;
       if (more){ more.hidden = !cut; more.textContent = "Alle " + rows.length + " Themen anzeigen"; }
       var tb = $("kcBody"); if (tb) tb.innerHTML = (cut ? rows.slice(0, 20) : rows).map(function(r){
-        return '<tr><td><b class="kc-t">' + esc(P[r.id][0]) + '</b></td>' +
+        return '<tr><td><b class="kc-t">' + esc(PP[r.id][0]) + '</b></td>' +
           '<td class="kc-vol"><div class="track"><div class="fill ' + COL[r.area] + '" style="width:' + Math.max(1.5, Math.sqrt(r.v / maxR) * 100).toFixed(1) + '%"></div></div><span>' + nv(r.v) + '</span></td>' +
-          '<td class="kc-k">' + esc(P[r.id][2]) + '</td></tr>';
+          (PP[r.id][4] == 1 ? '<td class="kc-k"><span class="sm-tag" style="background:var(--good-soft);color:var(--good)">neu</span> ' : PP[r.id][4] == 2 ? '<td class="kc-k"><span class="sm-tag" style="background:var(--warn-soft);color:var(--warn)">klären</span> ' : PP[r.id][4] == 4 ? '<td class="kc-k"><span class="sm-tag" style="background:var(--good-soft);color:var(--good)">Relaunch</span> ' : PP[r.id][4] == 3 ? '<td class="kc-k"><span class="sm-tag" style="background:var(--line,#eee);color:var(--mut,#777)">später</span> ' : '<td class="kc-k">') + (PP[r.id][2] ? '' : '<span class="sm-m">keine Suchbegriffe, Seite für Besucher und Anfragen</span>') + esc(PP[r.id][2]) + '</td></tr>';
       }).join("");
       var c = $("kcCount"); if (c) c.textContent = rows.length + " Themen";
     }
@@ -1937,7 +2045,7 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
     if (k){
       k.innerHTML = '<div class="kpi"><div class="v">' + nf(sumA) + '</div><div class="l">Suchen pro Monat über alle Menüthemen</div></div>' +
         '<div class="kpi"><div class="v">' + ROWS.length + '</div><div class="l">Themen mit Suchvolumen</div></div>' +
-        '<div class="kpi"><div class="v">' + nf(ROWS[0] ? ROWS[0].v : 0) + '</div><div class="l">grösstes Thema</div><div class="d">' + ROWS.slice(0, 4).map(function(r){ return esc(P[r.id][0]); }).join(", ") + '</div></div>';
+        '<div class="kpi"><div class="v">' + nf(ROWS[0] ? ROWS[0].v : 0) + '</div><div class="l">grösstes Thema</div><div class="d">' + ROWS.slice(0, 4).map(function(r){ return esc(PP[r.id][0]); }).join(", ") + '</div></div>';
     }
   })();
 
@@ -1949,3 +2057,80 @@ ol.q li::marker{color:var(--red-ink);font-weight:700}
   }
 })();
 </script>
+<!--SM-START-->
+<script>
+(function(){
+  var D = {"items": [{"sec": "Startseite", "st": "K", "name": "Startseite", "url": "/", "why": "Hauptkeyword bleibt «bodenleger luzern»: Die Startseite steht dort heute auf Pos. 1. Die Top 10 sind lokale Firmen mit ihrer Startseite.", "kw": "bodenleger luzern", "vol": 60, "comp": 28, "pos": 1, "intent": "H", "ok": "ja", "sc": "Lokale Firmen mit Startseite, dazu Portale; richli Pos. 1 mit der Startseite", "parent": null, "id": 142, "gi": 0, "grp": "Übersicht", "live": ["/"]}, {"sec": "Parkett", "st": "K", "name": "Parkett Luzern", "url": "/parkett/", "why": "Übersicht auf Luzern ausgerichtet: Allgemeine Begriffe wie «parkett kaufen schweiz» gehen an Hersteller und Shops. Für «parkett luzern» rankt richli.ch heute auf Pos. 2.", "kw": "parkett luzern", "vol": 30, "comp": 23, "pos": 2, "intent": "H", "ok": "ja", "sc": "Lokale Parkettfirmen mit ihrer Startseite; richli Pos. 2 mit der heutigen Parkett-Hauptseite", "parent": null, "id": 0, "gi": 0, "grp": "Übersicht", "live": ["/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/"]}, {"sec": "Parkett", "st": "M", "name": "Parkett Luzern", "url": "/parkett/luzern/", "why": "Die Parkett-Übersicht wird die Luzern-Seite. Zwei Seiten würden sich «parkett luzern» teilen.", "target": "/parkett/", "kw": "parkett luzern", "vol": 30, "comp": 23, "pos": 2, "intent": "H", "ok": "ja", "sc": "Lokale Parkettfirmen mit ihrer Startseite; richli Pos. 2 mit der heutigen Parkett-Hauptseite", "parent": 0, "id": 16, "gi": 0, "grp": "Übersicht"}, {"sec": "Parkett", "st": "M", "name": "Kirschbaumparkett", "url": "/parkett/kirschbaum/", "why": "Holzarten/Farbvarianten als Abschnitte.", "target": "/parkett/", "kw": "kirschbaum parkett", "vol": 20, "comp": 27, "parent": 0, "id": 30, "gi": 0, "grp": "Übersicht"}, {"sec": "Parkett", "st": "M", "name": "Filz- & Möbelgleiter", "url": "/parkett/moebelgleiter/", "target": "Pflegeprodukte", "parent": 0, "id": 34, "gi": 0, "grp": "Übersicht"}, {"sec": "Parkett", "st": "K", "name": "Eichenparkett", "url": "/parkett/eiche/", "kw": "eichenparkett", "vol": 400, "comp": 44, "intent": "S", "parent": 0, "id": 6, "gi": 1, "grp": "Holzarten", "why": "400 Suchen; schnyder, parkett-agentur, grafparkett; Abschnitte geölt, weiss geölt, rustikal, geräuchert."}, {"sec": "Parkett", "st": "K", "name": "Nussbaumparkett", "url": "/parkett/nussbaum/", "kw": "nussbaum parkett", "vol": 70, "comp": 27, "intent": "S", "parent": 0, "id": 7, "gi": 1, "grp": "Holzarten", "why": "70 Suchen; parkett-agentur, grafparkett, sonst Hersteller und Shops (knapp)."}, {"sec": "Parkett", "st": "M", "name": "Eiche geräuchert", "url": "/parkett/eiche-geraeuchert/", "target": "/parkett/eiche/", "kw": "eiche geräuchert", "vol": 60, "comp": 27, "parent": 6, "id": 21, "gi": 1, "grp": "Holzarten"}, {"sec": "Parkett", "st": "M", "name": "Ahornparkett", "url": "/parkett/ahorn/", "why": "Abschnitt auf Parkett-Übersicht: Nur 1 Fachbetrieb (holzkonzept), sonst Hersteller und Shops.", "target": "/parkett/", "kw": "ahorn parkett", "vol": 70, "comp": 27, "parent": 0, "id": 24, "pos": null, "drop": false, "intent": null, "ok": null, "gi": 0, "grp": "Übersicht"}, {"sec": "Parkett", "st": "M", "name": "Bambusparkett", "url": "/parkett/bambus/", "why": "Abschnitt auf Parkett-Übersicht: Wettbewerb 36 %, Top 10 vor allem Bambus-Händler und Shops.", "target": "/parkett/", "kw": "bambusparkett", "vol": 40, "comp": 36, "parent": 0, "id": 25, "pos": null, "drop": false, "intent": null, "ok": null, "gi": 0, "grp": "Übersicht"}, {"sec": "Parkett", "st": "M", "name": "Buchenparkett", "url": "/parkett/buche/", "why": "Abschnitt auf der Parkett-Übersicht: «buche parkett» 40 Suchen, Top 10 fast nur Hersteller und Shops.", "target": "/parkett/", "kw": "buche parkett", "vol": 40, "comp": 24, "parent": 0, "id": 26, "pos": null, "drop": false, "intent": null, "ok": null, "gi": 0, "grp": "Übersicht"}, {"sec": "Parkett", "st": "M", "name": "Eschenparkett", "url": "/parkett/esche/", "why": "Abschnitt auf Parkett-Übersicht: Nur 1 Fachbetrieb (parkett-agentur), sonst Hersteller, Shops, Baumarkt.", "target": "/parkett/", "kw": "esche parkett", "vol": 40, "comp": 25, "parent": 0, "id": 28, "pos": null, "drop": false, "intent": null, "ok": null, "gi": 0, "grp": "Übersicht"}, {"sec": "Parkett", "st": "N", "name": "Lärchenparkett", "url": "/parkett/laerche/", "why": "30 Suchen, 24 %, Fachbetriebe ranken (parkett-agentur, holzpunkt, grafparkett).", "target": null, "kw": "lärche parkett", "vol": 30, "comp": 24, "parent": 0, "id": 31, "pos": null, "drop": false, "intent": null, "ok": null, "gi": 1, "grp": "Holzarten"}, {"sec": "Parkett", "st": "M", "name": "Eiche geölt", "url": "/parkett/eiche-geoelt/", "target": "/parkett/eiche/", "kw": "parkett eiche geölt", "vol": 60, "comp": 24, "parent": 6, "id": 20, "pos": null, "why": "Abschnitt auf Eichenparkett: gleiche Treffer wie «eichenparkett», sonst Konkurrenz zur eigenen Seite.", "drop": false, "intent": null, "ok": null, "gi": 1, "grp": "Holzarten"}, {"sec": "Parkett", "st": "M", "name": "Eiche rustikal", "url": "/parkett/eiche-rustikal/", "target": "/parkett/eiche/", "kw": "parkett eiche rustikal", "vol": 40, "comp": 23, "parent": 6, "id": 22, "pos": null, "why": "Abschnitt auf Eichenparkett: gleiche Treffer wie «eichenparkett», sonst Konkurrenz zur eigenen Seite.", "drop": false, "intent": null, "ok": null, "gi": 1, "grp": "Holzarten"}, {"sec": "Parkett", "st": "M", "name": "Eiche weiss geölt", "url": "/parkett/eiche-weiss-geoelt/", "target": "/parkett/eiche/", "kw": "eiche weiss geölt", "vol": 40, "comp": 23, "parent": 6, "id": 23, "pos": null, "why": "Abschnitt auf Eichenparkett: gleiche Treffer wie «eichenparkett», sonst Konkurrenz zur eigenen Seite.", "drop": false, "intent": null, "ok": null, "gi": 1, "grp": "Holzarten"}, {"sec": "Parkett", "st": "M", "name": "Dunkles Parkett", "url": "/parkett/dunkel/", "why": "Abschnitt auf Parkett-Übersicht: Nur grafparkett, sonst Farbfilter von Shops (planeo, woodstore, deinetuer); geprüft 9.12..", "target": "/parkett/", "kw": "parkett dunkel", "vol": 30, "comp": 23, "parent": 0, "id": 27, "pos": null, "drop": false, "intent": null, "ok": null, "gi": 0, "grp": "Übersicht"}, {"sec": "Parkett", "st": "M", "name": "Helles Parkett", "url": "/parkett/hell/", "why": "Abschnitt auf Parkett-Übersicht: Top 10 nur Shops und Hersteller (planeo, benz24, deinetuer, OBI); geprüft 9.12..", "target": "/parkett/", "kw": "parkett hell", "vol": 30, "comp": 23, "parent": 0, "id": 29, "pos": null, "drop": false, "intent": null, "ok": null, "gi": 0, "grp": "Übersicht"}, {"sec": "Parkett", "st": "K", "name": "Fischgrät & Chevron", "url": "/parkett/fischgraet/", "why": "Französisches Fischgrät, Randfries.", "kw": "parkett fischgrät verlegen", "vol": 20, "comp": 20, "pos": 11, "intent": "G", "parent": 0, "id": 8, "gi": 3, "grp": "Verlegearten & Formate"}, {"sec": "Parkett", "st": "M", "name": "Landhausdielen", "url": "/parkett/landhausdielen/", "why": "Abschnitt auf Landhaus- & Massivholzdielen: Top 10 Hersteller und Shops (Bauwerk, Meister, leondo, woodstore).", "kw": "landhausdiele eiche", "vol": 60, "comp": 26, "intent": "S", "parent": 11, "id": 9, "gi": 3, "grp": "Verlegearten & Formate", "target": "/parkett/massivholzdielen/"}, {"sec": "Parkett", "st": "K", "name": "Fertig- & Mehrschichtparkett", "url": "/parkett/fertigparkett/", "kw": "fertigparkett", "vol": 80, "comp": 39, "intent": "S", "parent": 0, "id": 10, "gi": 3, "grp": "Verlegearten & Formate", "why": "80 Suchen; grafparkett, solumboden, sonst Baumärkte und Shops (knapp)."}, {"sec": "Parkett", "st": "K", "name": "Landhaus- & Massivholzdielen", "url": "/parkett/massivholzdielen/", "kw": "dielenboden", "vol": 100, "comp": 41, "intent": "G", "parent": 0, "id": 11, "gi": 3, "grp": "Verlegearten & Formate", "why": "Eine Seite für Landhaus- und Massivholzdielen; zusammen etwa 400 Suchen; einzeln vor allem Shops und Hersteller."}, {"sec": "Parkett", "st": "M", "name": "Klötzli- & Mosaikparkett", "url": "/parkett/kloetzliparkett/", "kw": "klötzliparkett", "vol": 100, "comp": 34, "intent": "S", "parent": 14, "id": 12, "gi": 3, "grp": "Verlegearten & Formate", "target": "/parkett/stabparkett/", "why": "Abschnitt auf Stab-, Riemen-, Tafel- & Klötzliparkett: Top 10 Bauwerk, Restposten-Shops; nur kuehni."}, {"sec": "Parkett", "st": "M", "name": "Tafelparkett", "url": "/parkett/tafelparkett/", "why": "Abschnitt auf Stab-, Riemen-, Tafel- & Klötzliparkett: 50 Suchen; Hersteller dominieren.", "kw": "tafelparkett", "vol": 50, "comp": 31, "intent": "S", "parent": 14, "id": 13, "gi": 3, "grp": "Verlegearten & Formate", "target": "/parkett/stabparkett/"}, {"sec": "Parkett", "st": "K", "name": "Stab-, Riemen-, Tafel- & Klötzliparkett", "url": "/parkett/stabparkett/", "kw": "stabparkett", "vol": 40, "comp": 33, "intent": "S", "parent": 0, "id": 14, "gi": 3, "grp": "Verlegearten & Formate", "why": "Eine Seite für Stab-, Riemen-, Tafel- und Klötzliparkett; zusammen etwa 240 Suchen; einzeln vor allem Hersteller und Shops."}, {"sec": "Parkett", "st": "M", "name": "Riemenparkett", "url": "/parkett/riemenparkett/", "target": "/parkett/stabparkett/", "kw": "riemenparkett", "vol": 50, "comp": 31, "parent": 14, "id": 32, "pos": null, "why": "Abschnitt auf Stab-, Riemen-, Tafel- & Klötzliparkett: Wettbewerb 31 %; gleiche Fachbetriebe wie Stabparkett, passt als Abschnitt.", "drop": false, "intent": null, "ok": null, "gi": 3, "grp": "Verlegearten & Formate"}, {"sec": "Parkett", "st": "M", "name": "Schiffsboden", "url": "/parkett/schiffsboden/", "target": "/parkett/massivholzdielen/", "kw": "schiffsboden", "vol": 50, "comp": 31, "parent": 11, "id": 33, "pos": null, "why": "Abschnitt auf Landhaus- & Massivholzdielen: Wettbewerb 31 %, viele Shops.", "drop": false, "intent": null, "ok": null, "gi": 3, "grp": "Verlegearten & Formate"}, {"sec": "Parkett", "st": "M", "name": "Wandverkleidung aus Holz", "url": "/parkett/wandverkleidung/", "kw": "wandverkleidung holz", "vol": 300, "comp": 40, "intent": "S", "parent": 11, "id": 151, "gi": 3, "grp": "Verlegearten & Formate", "target": "/parkett/massivholzdielen/", "why": "Abschnitt auf Landhaus- & Massivholzdielen: Wettbewerb 40 %, Top 10 nur Baumärkte und Shops."}, {"sec": "Parkett", "st": "K", "name": "Parkett verlegen", "url": "/parkett/verlegen/", "kw": "parkett verlegen kosten", "vol": 30, "comp": 22, "intent": "I", "ok": "teils", "sc": "Preis-Ratgeber und Offertportale", "parent": 0, "id": 1, "gi": 4, "grp": "Dienstleistungen"}, {"sec": "Parkett", "st": "N", "name": "Parkett sanieren & restaurieren", "url": "/parkett/sanieren/", "why": "Rankt Pos. 6; Kunde: Prio 1.", "kw": "parkett sanieren", "vol": 20, "comp": 21, "pos": 6, "intent": "H", "ok": "ja", "sc": "Anbieter und Ratgeber gemischt, richli Pos. 6", "parent": 0, "id": 2, "gi": 4, "grp": "Dienstleistungen"}, {"sec": "Parkett", "st": "K", "name": "Parkett schleifen & versiegeln", "url": "/parkett/schleifen/", "kw": "parkett schleifen", "vol": 300, "comp": 40, "pos": 6, "intent": "G", "parent": 0, "id": 3, "gi": 4, "grp": "Dienstleistungen", "live": ["/parkett-schleifen-neu-oelen/", "/parkett-schleifen-versiegeln/", "/parkett-schleifen-buersten-neu-oelen/", "/boden-und-wandbelaege-verlegen/parkett-holzboden-verlegen-luzern-umgebung/bodenpflege-parkett/"]}, {"sec": "Parkett", "st": "K", "name": "Parkett grundreinigen & nachölen", "url": "/parkett/oelen/", "kw": "professionelle parkettreinigung", "vol": 10, "comp": 14, "pos": 4, "intent": "G", "parent": 0, "id": 4, "gi": 4, "grp": "Dienstleistungen", "live": ["/parkett-grundreinigen-nachoelen/"]}, {"sec": "Parkett", "st": "K", "name": "Parkett reparieren", "url": "/parkett/reparieren/", "kw": "parkett reparatur", "vol": 20, "comp": 22, "intent": "G", "parent": 0, "id": 5, "gi": 4, "grp": "Dienstleistungen", "why": "Ratgeber und Kostenportale, dazu schreiner48 und grafparkett."}, {"sec": "Parkett", "st": "K", "name": "Treppenbeläge & Treppenrenovation", "url": "/parkett/treppen/", "why": "Rankt Pos. 8 für «parkett treppe»; dazu «holztreppe renovieren» 80 / 34 % als weiterer Begriff, Top 10 Treppenbauer und Ratgeber.", "kw": "parkett treppe", "vol": 20, "comp": 22, "pos": 8, "intent": "G", "ok": "teils", "sc": "Zubehör und Händler dominieren", "parent": 0, "id": 15, "gi": 4, "grp": "Dienstleistungen"}, {"sec": "Parkett", "st": "X", "name": "Parkett-Service (Claude-Neuvorschlag)", "url": "/parkett/sanieren/", "why": "Keine zusätzliche URL.", "target": "/parkett/sanieren/", "parent": 2, "id": 37, "gi": 4, "grp": "Dienstleistungen"}, {"sec": "Parkett", "st": "M", "name": "Sockelleisten", "url": "/parkett/sockelleisten/", "target": "/parkett/verlegen/", "kw": "sockelleisten montieren lassen", "vol": 10, "comp": 0, "parent": 1, "id": 35, "pos": null, "why": "Abschnitt auf Parkett verlegen: «sockelleisten» 900 Suchen, aber nur Shops und Baumärkte; Anbieter-Begriffe je 10.", "drop": false, "intent": null, "ok": null, "gi": 4, "grp": "Dienstleistungen"}, {"sec": "Parkett", "st": "M", "name": "Trittschalldämmung", "url": "/parkett/trittschalldaemmung/", "target": "/parkett/verlegen/", "kw": "trittschalldämmung parkett", "vol": 60, "comp": 27, "parent": 1, "id": 36, "pos": null, "why": "Abschnitt auf Parkett verlegen: Zubehör: Top 10 Ratgeber, Baumärkte, Zubehör-Shops.", "drop": false, "intent": null, "ok": null, "gi": 4, "grp": "Dienstleistungen"}, {"sec": "Parkett", "st": "K", "name": "WOODlife", "url": "/parkett/woodlife/", "why": "Auf richli.ch als Parkettmarke mit eigener Unterseite.", "kw": "woodlife", "vol": 10, "comp": 0, "sc": "keine Daten (zu wenig Suchen)", "parent": 0, "id": 19, "gi": 6, "grp": "Exklusiv", "live": ["/woodlife-richli/"]}, {"sec": "Platten & Naturstein", "st": "K", "name": "Plattenleger & Platten Luzern", "url": "/platten/", "why": "Eine Seite für «plattenleger luzern» (Pos. 5) und «platten luzern» (Pos. 1).", "kw": "plattenleger luzern", "vol": 40, "pos": 5, "intent": "G", "ok": "ja", "sc": "search.ch und ofri auf 1 und 2, dann lokale Plattenleger; richli Pos. 5 mit der Platten-Seite", "parent": null, "id": 64, "gi": 0, "grp": "Übersicht", "live": ["/boden-und-wandbelaege-verlegen/plattenbelaege/"]}, {"sec": "Platten & Naturstein", "st": "M", "name": "Platten reparieren", "url": "/platten/reparieren/", "why": "Zu wenig Suchen für eine eigene Seite (plättli reparieren 10, fliesen reparieren 30, Top 10 nur Anleitungen). Als eigener Abschnitt «Plättli reparieren & ersetzen» auf der Platten-Übersicht.", "target": "/platten/", "kw": "plättli reparieren", "vol": 10, "comp": 0, "sc": "keine Daten; «fliesen reparieren» (30): nur Anleitungen (Hornbach, Obi, Bosch, Pattex)", "parent": 64, "id": 77, "gi": 0, "grp": "Übersicht"}, {"sec": "Platten & Naturstein", "st": "X", "name": "Terrassenplatten & Aussenbeläge", "url": "/platten/terrasse/", "why": "Aussenbereich vorerst weggelassen (Elias klärt).", "drop": true, "kw": "natursteinplatten garten", "vol": 100, "comp": 36, "intent": "S", "parent": 64, "id": 78, "gi": 0, "grp": "Übersicht"}, {"sec": "Platten & Naturstein", "st": "M", "name": "Plattenleger Luzern", "url": "/platten/plattenleger/", "why": "Gleiche Suche wie die Platten-Übersicht. Zusammengelegt.", "target": "/platten/", "kw": "plattenleger luzern", "vol": 40, "comp": 21, "pos": 5, "intent": "G", "ok": "ja", "sc": "search.ch und ofri auf 1 und 2, dann lokale Plattenleger; richli Pos. 5 mit der Platten-Seite", "parent": 64, "id": 79, "gi": 0, "grp": "Übersicht"}, {"sec": "Platten & Naturstein", "st": "X", "name": "Balkon- & Sitzplatzplatten", "url": "/platten/balkon-sitzplatz/", "target": "/platten/terrasse/", "drop": true, "kw": "feinsteinzeug terrassenplatten", "vol": 70, "comp": 27, "parent": 64, "id": 83, "gi": 0, "grp": "Übersicht"}, {"sec": "Platten & Naturstein", "st": "M", "name": "Platten-Sortiment", "url": "/platten/sortiment/", "target": "/platten/", "kw": "plättli kaufen", "vol": 10, "comp": 19, "parent": 64, "id": 84, "gi": 0, "grp": "Übersicht"}, {"sec": "Platten & Naturstein", "st": "X", "name": "Stelzlager separat", "url": "/platten/terrasse/", "why": "Aussenbereich vorerst weggelassen (Elias klärt).", "drop": true, "kw": "natursteinplatten garten", "vol": 100, "comp": 36, "parent": 64, "id": 88, "gi": 0, "grp": "Übersicht"}, {"sec": "Platten & Naturstein", "st": "K", "name": "Keramik & Feinsteinzeug", "url": "/platten/keramik/", "kw": "keramikplatten", "vol": 400, "comp": 40, "pos": 4, "intent": "S", "parent": 64, "id": 65, "gi": 1, "grp": "Materialien", "live": ["/boden-und-wandbelaege-verlegen/keramikplatten-boden-glasmosaik-verlegen/"]}, {"sec": "Platten & Naturstein", "st": "K", "name": "Naturstein", "url": "/platten/naturstein/", "kw": "natursteine luzern", "vol": 10, "comp": 20, "pos": 4, "intent": "S", "parent": 64, "id": 66, "gi": 1, "grp": "Materialien", "live": ["/boden-und-wandbelaege-verlegen/natursteine-luzern/"]}, {"sec": "Platten & Naturstein", "st": "K", "name": "Travertin, Marmor & Natursteinsorten", "url": "/platten/natursteinsorten/", "kw": "quarzit platten", "vol": 10, "comp": 17, "intent": "S", "parent": 64, "id": 67, "gi": 1, "grp": "Materialien"}, {"sec": "Platten & Naturstein", "st": "M", "name": "Grossformatige Platten & XXL-Platten", "url": "/platten/xxl-platten/", "why": "Abschnitt auf Keramik & Feinsteinzeug: Nur 10 Suchen; als Abschnitt.", "kw": "xxl platten", "vol": 10, "comp": 0, "sc": "keine Daten (zu wenig Suchen)", "parent": 65, "id": 68, "gi": 1, "grp": "Materialien", "target": "/platten/keramik/"}, {"sec": "Platten & Naturstein", "st": "M", "name": "Küchenrückwände aus Platten", "url": "/platten/kuechenrueckwand/", "why": "Abschnitt auf Wandplatten: Nur studio-stena, sonst Shops, Küchenbauer, IKEA.", "kw": "küchenrückwand platten", "vol": 30, "comp": 26, "intent": "S", "ok": "teils", "sc": "Shops und Küchenbauer, ein Plattenstudio", "parent": 72, "id": 69, "gi": 1, "grp": "Materialien", "target": "/platten/wand/"}, {"sec": "Platten & Naturstein", "st": "K", "name": "Platten in Holzoptik", "url": "/platten/holzoptik/", "kw": "bodenplatten holzoptik", "vol": 100, "comp": 29, "pos": 7, "intent": "S", "parent": 64, "id": 71, "gi": 1, "grp": "Materialien", "live": ["/boden-und-wandbelaege-verlegen/holzoptikplatten/"]}, {"sec": "Platten & Naturstein", "st": "K", "name": "Wandplatten", "url": "/platten/wand/", "kw": "boden und wandplatten", "vol": 10, "comp": 13, "pos": 6, "intent": "S", "parent": 64, "id": 72, "gi": 1, "grp": "Materialien"}, {"sec": "Platten & Naturstein", "st": "X", "name": "Marmor separat", "url": "/platten/natursteinsorten/", "target": "/platten/natursteinsorten/", "kw": "quarzit platten", "vol": 10, "comp": 17, "parent": 67, "id": 85, "gi": 1, "grp": "Materialien"}, {"sec": "Platten & Naturstein", "st": "X", "name": "Mosaikplatten separat", "url": "/platten/badezimmer/ und /platten/wand/", "target": "/platten/badezimmer/ und /platten/wand/", "parent": 73, "id": 86, "gi": 1, "grp": "Materialien"}, {"sec": "Platten & Naturstein", "st": "M", "name": "Waschbecken aus Platten", "url": "/platten/waschtische/", "kw": "gefliestes waschbecken", "vol": 10, "comp": 0, "sc": "keine Daten (zu wenig Suchen)", "parent": 73, "id": 70, "gi": 2, "grp": "Badezimmer", "target": "/platten/badezimmer/", "why": "Abschnitt auf Badezimmer-Platten: Nur 10 Suchen; als Abschnitt."}, {"sec": "Platten & Naturstein", "st": "K", "name": "Badezimmer-Platten", "url": "/platten/badezimmer/", "kw": "plättli badezimmer", "vol": 70, "comp": 27, "intent": "G", "ok": "ja", "sc": "Plattengeschäfte (studio-stena, ganz-baukeramik, mosafil) und Baumärkte", "parent": 64, "id": 73, "gi": 2, "grp": "Badezimmer"}, {"sec": "Platten & Naturstein", "st": "K", "name": "Badsanierung & Badumbau Luzern", "url": "/platten/badsanierung/", "why": "Richli koordiniert die ganze Badsanierung, inklusive Planung und Bad neu plätteln.", "kw": "bad renovation", "vol": 90, "comp": 28, "intent": "I", "ok": "teils", "sc": "Ratgeber und Sanitärmarken", "parent": 64, "id": 74, "gi": 2, "grp": "Badezimmer"}, {"sec": "Platten & Naturstein", "st": "N", "name": "Bodenebene Duschen & Duschsanierung", "url": "/platten/duschsanierung/", "why": "40 Suchen, 20 %, Badumbau-Firmen und Plattengeschäft ranken; Kunde: «keine Stufe mehr».", "kw": "badewanne durch dusche ersetzen", "vol": 40, "comp": 20, "intent": "H", "ok": "ja", "sc": "Umbau-Anbieter dominieren", "parent": 64, "id": 75, "gi": 2, "grp": "Badezimmer"}, {"sec": "Platten & Naturstein", "st": "K", "name": "Fugen erneuern", "url": "/platten/fugen-erneuern/", "why": "«fugensanierung» passt nicht (Top 10: Abdichtung, Fassaden, Strassen). Weiterer Begriff: fugen erneuern 200 (Wettb. 33 %, Top 10 v. a. Baumärkte, ab Pos. 4 Kostenportale und Fugen-Firmen).", "kw": "fugen erneuern lassen", "vol": 10, "comp": 0, "sc": "keine Daten; «fugen erneuern» (200): Baumärkte, dazu Kostenportale und Fugen-Firmen", "parent": 64, "id": 76, "gi": 2, "grp": "Badezimmer"}, {"sec": "Platten & Naturstein", "st": "X", "name": "Badplanung / Bad neu plätteln / Badsanierung mit Ort", "url": "/platten/badsanierung/", "target": "/platten/badsanierung/", "kw": "bad renovation", "vol": 90, "comp": 28, "parent": 74, "id": 87, "gi": 2, "grp": "Badezimmer"}, {"sec": "Platten & Naturstein", "st": "M", "name": "Plattenleger Uri", "url": "/standorte/uri/", "why": "Uri gehört laut Kunde nicht zum Einzugsgebiet. Die Referenz Kantonsspital Uri bleibt unter Referenzen. Vor dem Redirect Klicks in der Search Console prüfen.", "target": "/regionen/", "kw": "plattenleger uri", "vol": 10, "comp": 14, "intent": "H", "parent": 131, "id": 81, "gi": 99, "grp": null}, {"sec": "Bodenbeläge", "st": "K", "name": "Bodenbeläge Luzern", "url": "/bodenbelaege/", "why": "Übersicht auf Luzern ausgerichtet. Bei «bodenbeläge» und «bodenbeläge schweiz» stehen Baumärkte, Shops und Wikipedia. «bodenleger luzern» bleibt bei der Startseite, die dort auf Pos. 1 steht.", "kw": "bodenbeläge luzern", "vol": 20, "pos": 4, "intent": "G", "ok": "ja", "sc": "search.ch und tedi vor richli (Pos. 4, Startseite); sonst lokale Firmen", "parent": null, "id": 38, "gi": 0, "grp": "Übersicht"}, {"sec": "Bodenbeläge", "st": "M", "name": "Bodenbeläge Luzern", "url": "/bodenbelaege/luzern/", "why": "Die Bodenbeläge-Übersicht wird die Luzern-Seite.", "target": "/bodenbelaege/", "kw": "bodenleger luzern", "vol": 60, "comp": 28, "pos": 1, "intent": "H", "ok": "ja", "sc": "Lokale Firmen mit Startseite, dazu Portale; richli Pos. 1 mit der Startseite", "parent": 38, "id": 51, "gi": 0, "grp": "Übersicht"}, {"sec": "Bodenbeläge", "st": "X", "name": "Industrieböden", "url": "/bodenbelaege/industrieboden/", "why": "Gestrichen: In den Top 10 stehen Beschichtungsfirmen.", "drop": true, "kw": "industriebodenbelag", "vol": 30, "comp": 28, "intent": "G", "ok": "teils", "sc": "Beschichter, Shops, Maler", "parent": 38, "id": 54, "gi": 0, "grp": "Übersicht"}, {"sec": "Bodenbeläge", "st": "X", "name": "Bodenbeläge verlegen separat", "url": "/bodenbelaege/", "target": "/bodenbelaege/", "kw": "bodenbeläge schweiz", "vol": 30, "comp": 20, "parent": 38, "id": 63, "gi": 0, "grp": "Übersicht"}, {"sec": "Bodenbeläge", "st": "K", "name": "Vinyl- & Designböden", "url": "/bodenbelaege/vinyl/", "kw": "pvc böden", "vol": 10, "comp": 25, "pos": 9, "intent": "S", "ok": "teils", "sc": "Shops dominieren, richli Pos. 5", "parent": 38, "id": 39, "gi": 1, "grp": "Vinyl, Linoleum & Co.", "live": ["/boden-und-wandbelaege-verlegen/pvc-vinylboden-verlegen/"]}, {"sec": "Bodenbeläge", "st": "K", "name": "Laminat", "url": "/bodenbelaege/laminat/", "kw": "laminat günstig verlegen lassen", "vol": 10, "comp": 5, "pos": 3, "intent": "S", "parent": 38, "id": 40, "gi": 1, "grp": "Vinyl, Linoleum & Co.", "live": ["/boden-und-wandbelaege-verlegen/laminat-verlegen-luzern/"]}, {"sec": "Bodenbeläge", "st": "K", "name": "Linoleum", "url": "/bodenbelaege/linoleum/", "kw": "linoleum", "vol": 1850, "comp": 53, "pos": 7, "intent": "G", "ok": "teils", "sc": "Wikipedia, Hersteller, Shops", "parent": 38, "id": 41, "gi": 1, "grp": "Vinyl, Linoleum & Co.", "live": ["/boden-und-wandbelaege-verlegen/linoleum-teppich-linoleumboden-verlegen/"]}, {"sec": "Bodenbeläge", "st": "K", "name": "Kork", "url": "/bodenbelaege/kork/", "kw": "kork bodenbelag", "vol": 60, "comp": 27, "intent": "S", "ok": "teils", "sc": "Shops und Baumärkte, wenige Fachbetriebe", "parent": 38, "id": 42, "gi": 1, "grp": "Vinyl, Linoleum & Co.", "live": ["/boden-und-wandbelaege-verlegen/korkboden-korkbelaege-verlegen-luzern/"]}, {"sec": "Bodenbeläge", "st": "K", "name": "Kautschuk", "url": "/bodenbelaege/kautschuk/", "kw": "kautschuk bodenbelag", "vol": 80, "comp": 28, "pos": 6, "intent": "G", "ok": "ja", "sc": "Hersteller und Fachbetriebe", "parent": 38, "id": 43, "gi": 1, "grp": "Vinyl, Linoleum & Co.", "live": ["/boden-und-wandbelaege-verlegen/kautschuk-bodenbelag-kautschukboden/"]}, {"sec": "Bodenbeläge", "st": "M", "name": "Linoleum verlegen", "url": "/bodenbelaege/linoleum-verlegen/", "target": "/bodenbelaege/linoleum/", "kw": "linoleum verlegen lassen", "vol": 10, "comp": 0, "parent": 41, "id": 56, "gi": 1, "grp": "Vinyl, Linoleum & Co."}, {"id": 9100, "url": "/bodenbelaege/bodenleger/", "nav": false, "drop": false, "md": null, "sc": null, "hint": null, "pos": null, "sec": "Bodenbeläge", "st": "X", "name": "Bodenleger", "kw": "bodenleger", "vol": 600, "comp": 40, "why": "Keine Seite: Startseite rankt Pos. 1 für «bodenleger luzern»; zweite Seite wäre Konkurrenz. Wettbewerb 40 %.", "target": "/", "intent": null, "ok": null, "parent": 38, "gi": 1, "grp": "Vinyl, Linoleum & Co."}, {"sec": "Bodenbeläge", "st": "K", "name": "Teppich & Spannteppich", "url": "/bodenbelaege/teppich/", "kw": "teppiche luzern", "vol": 30, "comp": 24, "pos": 5, "intent": "S", "ok": "teils", "sc": "lokale Teppichhändler", "parent": 38, "id": 44, "gi": 2, "grp": "Teppich", "live": ["/boden-und-wandbelaege-verlegen/teppichboden-verlegen-lassen-luzern/"]}, {"sec": "Bodenbeläge", "st": "N", "name": "Teppiche nach Mass", "url": "/bodenbelaege/teppiche-nach-mass/", "why": "100 Suchen, 24 %; kramis und bopp ranken, aber viele Shops (knapp).", "kw": "teppich nach mass schweiz", "vol": 100, "comp": 24, "intent": "S", "ok": "teils", "sc": "Shops mit Zuschnitt", "parent": 38, "id": 45, "gi": 2, "grp": "Teppich"}, {"sec": "Bodenbeläge", "st": "M", "name": "Teppichfliesen", "url": "/bodenbelaege/teppichfliesen/", "kw": "teppichfliesen büro", "vol": 10, "comp": 13, "intent": "S", "parent": 44, "id": 46, "gi": 2, "grp": "Teppich", "target": "/bodenbelaege/teppich/", "why": "Abschnitt auf Teppich & Spannteppich: Top 10 nur Shops, Baumärkte, Hersteller."}, {"sec": "Bodenbeläge", "st": "M", "name": "Nadelfilz & Filzböden", "url": "/bodenbelaege/nadelfilz/", "why": "Keine eigene Seite: nadelfilz 100, nadelfilz teppich 80, Top 10 vor allem Baumärkte und Shops, richli.ch rankt nicht. Als Abschnitt auf der Teppich-Seite.", "target": "/bodenbelaege/teppich/", "kw": "nadelfilz verlegen", "vol": 10, "comp": 0, "intent": "G", "parent": 44, "id": 47, "gi": 2, "grp": "Teppich"}, {"sec": "Bodenbeläge", "st": "N", "name": "Individuelle Objektteppiche & bedruckte Böden", "url": "/bodenbelaege/individuelle-objektteppiche/", "why": "Kundenwunsch (Wegführung, Druck); nur 10 Suchen.", "kw": "objektteppich", "vol": 10, "comp": 0, "sc": "keine Daten (zu wenig Suchen)", "parent": 38, "id": 50, "gi": 2, "grp": "Teppich"}, {"sec": "Bodenbeläge", "st": "X", "name": "Outdoor-Teppiche", "url": "/bodenbelaege/outdoor-teppich/", "why": "Starke Shop-Intention; nur bei tatsächlichem Angebot integrieren.", "target": "/bodenbelaege/teppich/", "drop": true, "kw": "outdoor teppich", "vol": 4800, "comp": 46, "parent": 44, "id": 57, "gi": 2, "grp": "Teppich"}, {"sec": "Bodenbeläge", "st": "X", "name": "Auslegeware", "url": "/bodenbelaege/teppich/", "target": "/bodenbelaege/teppich/", "kw": "teppiche luzern", "vol": 30, "comp": 24, "parent": 44, "id": 58, "gi": 2, "grp": "Teppich"}, {"sec": "Bodenbeläge", "st": "K", "name": "Schmutzfangmatten", "url": "/bodenbelaege/matten/", "why": "Logomatten integrieren.", "kw": "sauberlaufzone", "vol": 40, "comp": 24, "intent": "S", "parent": 38, "id": 48, "gi": 3, "grp": "Eingänge & Objekte", "live": ["/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"]}, {"sec": "Bodenbeläge", "st": "K", "name": "Schmutzschleusen", "url": "/bodenbelaege/schmutzschleusen/", "kw": "schmutzschleuse", "vol": 600, "comp": 42, "pos": 7, "intent": "G", "parent": 38, "id": 49, "gi": 3, "grp": "Eingänge & Objekte", "live": ["/boden-und-wandbelaege-verlegen/schmutzschleusen-teppich-schmutzfangmatten-schmutzteppich/"]}, {"sec": "Bodenbeläge", "st": "X", "name": "Spezialböden / Kegelbahn", "url": "/objekte/", "why": "Anwendungsbeispiele statt eigener URLs; Kegelbahn 0 SV.", "target": "/objekte/", "parent": 113, "id": 60, "gi": 99, "grp": null}, {"sec": "Bodenbeläge", "st": "X", "name": "Kork / Filz als zusätzliche Seiten", "url": "bestehende Kork-/Nadelfilzseiten", "target": "bestehende Kork-/Nadelfilzseiten", "parent": null, "id": 59, "gi": 99, "grp": null}, {"sec": "Bodenbeläge", "st": "X", "name": "ESD-Böden", "url": "Industrieböden, falls freigegeben", "target": "Industrieböden, falls freigegeben", "parent": null, "id": 61, "gi": 99, "grp": null}, {"sec": "Bodenbeläge", "st": "X", "name": "Bodenleitsysteme / Logo / Wegführung", "url": "individuelle Objektteppiche", "target": "individuelle Objektteppiche", "parent": null, "id": 62, "gi": 99, "grp": null}, {"sec": "Vorhänge", "st": "K", "name": "Vorhänge nach Mass Luzern", "url": "/vorhaenge/", "why": "Vorhangberatung, Aufmass, Heimberatung und Ausstellung.", "kw": "vorhänge luzern", "vol": 20, "comp": 22, "pos": 4, "intent": "H", "ok": "ja", "sc": "lokale Anbieter, richli Pos. 2", "parent": null, "id": 89, "gi": 0, "grp": "Übersicht", "live": ["/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/"]}, {"sec": "Vorhänge", "st": "K", "name": "Tag- & Nachtvorhänge", "url": "/vorhaenge/tag-nacht/", "kw": "tag und nacht vorhänge", "vol": 10, "comp": 0, "intent": "G", "parent": 89, "id": 90, "gi": 1, "grp": "Vorhangarten", "why": "Produktportfolio (Sortiment): Seite auch mit wenig Suchen; mit blickdichten und transparenten Vorhängen; Anbieter-Begriff «tag und nacht vorhänge»."}, {"sec": "Vorhänge", "st": "K", "name": "Flächenvorhänge & Sichtschutz", "url": "/vorhaenge/flaechenvorhaenge/", "kw": "flächenvorhang nach mass", "vol": 20, "comp": 17, "intent": "S", "parent": 89, "id": 94, "gi": 1, "grp": "Vorhangarten", "why": "Produktportfolio (Sortiment): Seite auch mit wenig Suchen; flächenvorhang 600 / 46 %; vorhangbox, mhz, messerwohnen, window-fashion ranken."}, {"sec": "Vorhänge", "st": "K", "name": "Vorhänge Schlafzimmer & Verdunkelung", "url": "/vorhaenge/schlafzimmer/", "why": "Ranking schützen.", "kw": "vorhänge für schlafzimmer", "vol": 50, "comp": 24, "pos": 8, "intent": "S", "parent": 89, "id": 103, "gi": 1, "grp": "Vorhangarten", "live": ["/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/schlafzimmer/"]}, {"sec": "Vorhänge", "st": "K", "name": "Thermovorhänge", "url": "/vorhaenge/thermovorhang/", "kw": "thermovorhang nach mass", "vol": 10, "comp": 0, "intent": "G", "parent": 89, "id": 93, "gi": 1, "grp": "Vorhangarten", "why": "Produktportfolio (Sortiment): Seite auch mit wenig Suchen; Anbieter-Begriff «thermovorhang nach mass»; Top 10 vor allem Shops."}, {"sec": "Vorhänge", "st": "K", "name": "Akustik- & Schallschutzvorhänge", "url": "/vorhaenge/akustik/", "kw": "akustikvorhang", "vol": 250, "comp": 39, "intent": "H", "parent": 89, "id": 92, "gi": 1, "grp": "Vorhangarten", "why": "Produktportfolio (Sortiment): Seite auch mit wenig Suchen; akustikvorhang 250 / 39 %; Akustik-Fachfirmen ranken; wichtig für Büros."}, {"sec": "Vorhänge", "st": "K", "name": "Plissees nach Mass", "url": "/vorhaenge/plissees/", "kw": "plissee vorhang", "vol": 50, "comp": 27, "intent": "S", "ok": "teils", "sc": "Onlineshops nach Mass", "parent": 89, "id": 95, "gi": 2, "grp": "Rollos & Plissees", "why": "Produktportfolio (Sortiment): Seite auch mit wenig Suchen; plissee nach mass 200 / 29 %; vorhangbox, mhz, storenonline; Abschnitt Duette-Wabenplissee."}, {"sec": "Vorhänge", "st": "K", "name": "Rollos nach Mass", "url": "/vorhaenge/rollos/", "kw": "rollo nach mass", "vol": 30, "comp": 20, "intent": "S", "ok": "teils", "sc": "Onlineshops mit Konfigurator", "parent": 89, "id": 96, "gi": 2, "grp": "Rollos & Plissees", "why": "Produktportfolio (Sortiment): Seite auch mit wenig Suchen; rollo nach mass 30 / 20 %."}, {"sec": "Vorhänge", "st": "K", "name": "Raffrollos", "url": "/vorhaenge/raffrollos/", "kw": "raffrollo nach mass", "vol": 10, "comp": 8, "intent": "S", "parent": 89, "id": 97, "gi": 2, "grp": "Rollos & Plissees", "why": "Produktportfolio (Sortiment): Seite auch mit wenig Suchen; raffrollo 450 / 47 %; mhz, window-fashion, swissplissees."}, {"sec": "Vorhänge", "st": "K", "name": "Vertikallamellen", "url": "/vorhaenge/vertikallamellen/", "kw": "lamellenvorhang nach mass", "vol": 10, "comp": 15, "intent": "S", "parent": 89, "id": 98, "gi": 2, "grp": "Rollos & Plissees", "why": "Produktportfolio (Sortiment): Seite auch mit wenig Suchen; lamellenvorhang 600 / 43 %; mhz, jud-inwil, shadetec."}, {"sec": "Vorhänge", "st": "K", "name": "Vorhangschienen & Montage", "url": "/vorhaenge/vorhangsysteme/", "kw": "vorhangschiene montieren lassen", "vol": 50, "comp": 0, "intent": "S", "parent": 89, "id": 100, "gi": 3, "grp": "Service & Objekt", "why": "Service mit Ranking-Chance: vorhangschiene montieren 60 / 27 %, montieren lassen 50 / 0 %."}, {"sec": "Vorhänge", "st": "K", "name": "Nähservice", "url": "/vorhaenge/naehen-kuerzen/", "kw": "vorhänge nähen lassen", "vol": 100, "comp": 28, "intent": "G", "ok": "ja", "sc": "Nähservices von Händlern", "parent": 89, "id": 101, "gi": 3, "grp": "Service & Objekt"}, {"sec": "Vorhänge", "st": "K", "name": "Vorhänge Büro & Objekt", "url": "/vorhaenge/buero-objekt/", "kw": "büro vorhänge", "vol": 40, "comp": 29, "pos": 6, "intent": "G", "ok": "teils", "sc": "Ideen und Shops, richli Pos. 6", "parent": 89, "id": 104, "gi": 3, "grp": "Service & Objekt", "live": ["/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/office/"]}, {"sec": "Vorhänge", "st": "M", "name": "Vorhangstoffe", "url": "/vorhaenge/vorhangstoffe/", "why": "Keine eigene Seite: vorhangstoffe 100, Top 10 vor allem Stoff-Shops und Hersteller, richli.ch rankt nicht. Als Abschnitt auf der Vorhänge-Übersicht.", "target": "/vorhaenge/", "kw": "samtvorhänge", "vol": 30, "comp": 26, "intent": "G", "parent": 89, "id": 99, "gi": 0, "grp": "Übersicht"}, {"sec": "Vorhänge", "st": "X", "name": "Outdoor-Vorhänge", "url": "/vorhaenge/outdoor/", "why": "Aussenbereich vorerst weggelassen (Elias klärt).", "drop": true, "kw": "outdoor vorhänge", "vol": 60, "comp": 24, "intent": "S", "parent": 89, "id": 105, "gi": 0, "grp": "Übersicht", "live": ["/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/outdoor/"]}, {"sec": "Vorhänge", "st": "M", "name": "Vorhänge Wohnzimmer", "url": "/vorhaenge/wohnzimmer/", "why": "Shop-/Inspirationsintention; bisherige Performance prüfen.", "target": "/vorhaenge/", "kw": "vorhänge wohnzimmer", "vol": 300, "comp": 33, "parent": 89, "id": 108, "gi": 0, "grp": "Übersicht", "live": ["/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/wohnzimmer/"]}, {"sec": "Vorhänge", "st": "M", "name": "Vorhänge Kinderzimmer", "url": "/vorhaenge/kinderzimmer/", "why": "Shop-/Inspirationsintention; bisherige Performance prüfen.", "target": "/vorhaenge/", "kw": "vorhänge kinderzimmer", "vol": 250, "comp": 37, "parent": 89, "id": 109, "gi": 0, "grp": "Übersicht", "live": ["/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/kinderzimmer/"]}, {"sec": "Vorhänge", "st": "M", "name": "Vorhänge Bad", "url": "/vorhaenge/bad/", "why": "Shop-/Inspirationsintention; bisherige Performance prüfen.", "target": "/vorhaenge/", "kw": "vorhang badezimmer", "vol": 40, "comp": 25, "parent": 89, "id": 111, "gi": 0, "grp": "Übersicht", "live": ["/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/boden-und-wandbelaege-verlegen-vorhang-neu-2022-bad/"]}, {"sec": "Vorhänge", "st": "X", "name": "Vorhangberatung separat", "url": "/vorhaenge/", "target": "/vorhaenge/", "kw": "vorhänge luzern", "vol": 20, "comp": 22, "parent": 89, "id": 112, "gi": 0, "grp": "Übersicht"}, {"sec": "Vorhänge", "st": "M", "name": "Verdunkelungsvorhänge", "url": "/vorhaenge/verdunkelung/", "kw": "verdunkelungsvorhänge nach mass", "vol": 20, "comp": 0, "intent": "S", "parent": 103, "id": 91, "gi": 1, "grp": "Vorhangarten", "target": "/vorhaenge/schlafzimmer/", "why": "Abschnitt auf Vorhänge Schlafzimmer & Verdunkelung: Gleiches Produkt wie die Schlafzimmer-Seite (Pos. 8); dort als Verdunkelungs-Seite."}, {"sec": "Vorhänge", "st": "M", "name": "Blickdichte & transparente Vorhänge", "url": "/vorhaenge/blickdicht-transparent/", "target": "/vorhaenge/tag-nacht/", "kw": "transparente vorhänge", "vol": 70, "comp": 28, "parent": 90, "id": 106, "gi": 1, "grp": "Vorhangarten"}, {"sec": "Vorhänge", "st": "M", "name": "Vorhänge Küche", "url": "/vorhaenge/kueche/", "why": "Abschnitt auf der Vorhänge-Übersicht: Top 10 fast nur Online-Shops.", "target": "/vorhaenge/", "kw": "vorhänge küche", "vol": 90, "comp": 29, "parent": 89, "id": 110, "pos": null, "drop": false, "intent": null, "ok": null, "gi": 0, "grp": "Übersicht", "live": ["/vorhaenge-kaufen-wohnzimmer-kinderzimmer-schlafzimmer/kueche/"]}, {"sec": "Vorhänge", "st": "M", "name": "Vorhangreinigung & Waschservice", "url": "/vorhaenge/reinigung/", "why": "Abschnitt auf Nähservice: Nur 20 Suchen.", "kw": "vorhangreinigung", "vol": 20, "comp": 0, "intent": "H", "ok": "teils", "sc": "Reinigungen und Vorhangservice", "parent": 101, "id": 102, "gi": 3, "grp": "Service & Objekt", "target": "/vorhaenge/naehen-kuerzen/"}, {"sec": "Vorhänge", "st": "M", "name": "Vorhangstangen", "url": "/vorhaenge/vorhangstangen/", "target": "/vorhaenge/vorhangsysteme/", "kw": "vorhangstange", "vol": 1350, "comp": 52, "parent": 100, "id": 107, "pos": null, "why": "Abschnitt auf Vorhangsysteme: «vorhangstange» 1350 Suchen, Wettbewerb 52 %, fast nur Shops.", "drop": false, "intent": null, "ok": null, "gi": 3, "grp": "Service & Objekt"}, {"sec": "Referenzen", "st": "K", "name": "Referenzen", "url": "/referenzen/", "why": "Einzelprojekte und vorhandene URLs erhalten; Filter nach Bereichen und Branchen.", "parent": null, "id": 145, "gi": 99, "grp": null, "live": ["/referenzen-richli-luzern/"]}, {"sec": "Referenzen", "st": "X", "name": "Badezimmer-Ideen", "url": "/referenzen/badezimmer/", "why": "Gestrichen: Top 10 sind Magazine und Hersteller.", "drop": true, "kw": "badezimmer ideen", "vol": 700, "comp": 44, "intent": "I", "ok": "nein", "sc": "Magazine und Hersteller", "parent": 145, "id": 146, "gi": 99, "grp": null}, {"sec": "Referenzen", "st": "X", "name": "Referenzen-Filter Bodenbeläge", "url": "/referenzen/?bereich=boden", "nav": true, "parent": 145, "id": 178, "gi": 99, "grp": null}, {"sec": "Referenzen", "st": "X", "name": "Referenzen-Filter Parkett", "url": "/referenzen/?bereich=parkett", "nav": true, "parent": 145, "id": 179, "gi": 99, "grp": null}, {"sec": "Referenzen", "st": "X", "name": "Referenzen-Filter Platten & Naturstein", "url": "/referenzen/?bereich=platten", "nav": true, "parent": 145, "id": 180, "gi": 99, "grp": null}, {"sec": "Referenzen", "st": "X", "name": "Referenzen-Filter Büro, Hotel, Schule", "url": "/referenzen/?objekt=gewerbe", "nav": true, "parent": 145, "id": 181, "gi": 99, "grp": null}, {"sec": "Über uns", "st": "K", "name": "Team & Geschichte", "url": "/ueber-uns/", "parent": null, "id": 143, "gi": 0, "grp": "Unternehmen", "live": ["/team-richli/", "/geschichte/"]}, {"sec": "Über uns", "st": "K", "name": "Handwerk", "url": "/ueber-uns/handwerk/", "parent": 143, "id": 144, "gi": 0, "grp": "Unternehmen", "live": ["/handwerk-mit-leidenschaft/"]}, {"sec": "Über uns", "st": "K", "name": "Karriere", "url": "/karriere/", "parent": null, "id": 147, "gi": 0, "grp": "Unternehmen", "live": ["/arbeite-bei-uns/"]}, {"sec": "Über uns", "st": "K", "name": "Lehrstellen", "url": "/karriere/lehrstellen/", "kw": "bodenleger lehrstellen", "vol": 10, "comp": 15, "pos": 4, "intent": "I", "ok": "ja", "sc": "Lehrstellenportale, richli Pos. 4", "parent": 147, "id": 148, "gi": 0, "grp": "Unternehmen", "live": ["/lernende/"]}, {"sec": "Über uns", "st": "K", "name": "Impressum & Datenschutz", "url": "bestehende URLs", "why": "Pflichtseiten", "parent": null, "id": 150, "gi": 0, "grp": "Unternehmen", "live": ["/impressum/", "/datenschutzerklaerung/"]}, {"sec": "Über uns", "st": "K", "name": "Ausstellung Emmenbrücke bei Luzern", "url": "/ausstellung/", "why": "Boden-, Parkett-, Platten- und Vorhangausstellung; Badezimmer Ausstellung Luzern.", "kw": "parkett ausstellung", "vol": 90, "comp": 25, "intent": "H", "ok": "ja", "sc": "Parkett-Fachgeschäfte mit Ausstellung", "parent": null, "id": 129, "gi": 1, "grp": "Besuch & Kontakt", "live": ["/ausstellung-bodenbelaege-vorhang-luzern/"]}, {"sec": "Über uns", "st": "M", "name": "Beratung & Planung", "url": "/service/beratung-planung/", "why": "Nicht im Navigationsentwurf. Beratung & Planung als Abschnitt auf «Beratungstermin buchen».", "kw": "bodenbelag beratung", "vol": 10, "comp": 0, "sc": "keine Daten (zu wenig Suchen)", "parent": 130, "id": 120, "gi": 1, "grp": "Besuch & Kontakt", "target": "/ausstellung/termin/"}, {"sec": "Über uns", "st": "K", "name": "Beratungstermin buchen", "url": "/ausstellung/termin/", "parent": 129, "id": 130, "gi": 1, "grp": "Besuch & Kontakt"}, {"sec": "Startseite", "st": "M", "name": "Für Private", "url": "/private/", "parent": 142, "id": 132, "gi": 0, "grp": "Übersicht", "target": "/", "why": "Nicht im Navigationsentwurf. Private Kunden spricht die Startseite an.", "live": ["/private/"]}, {"sec": "Über uns", "st": "K", "name": "Kontakt", "url": "/kontakt/", "parent": null, "id": 149, "gi": 1, "grp": "Besuch & Kontakt", "live": ["/kontakt/"]}, {"sec": "Über uns", "st": "K", "name": "Geschäftskunden", "url": "/geschaeftskunden/", "parent": null, "id": 133, "gi": 2, "grp": "Geschäftskunden"}, {"sec": "Über uns", "st": "X", "name": "Wohnüberbauungen", "url": "/geschaeftskunden/", "target": "/geschaeftskunden/", "parent": 133, "id": 118, "gi": 2, "grp": "Geschäftskunden"}, {"sec": "Über uns", "st": "K", "name": "Objektarten", "url": "/objekte/", "parent": 133, "id": 113, "gi": 2, "grp": "Geschäftskunden", "why": "Eine Seite «Objektarten»: Büros, Schulen, Kindergärten, Turnhallen, Industrie, Kegelbahn als Abschnitte."}, {"sec": "Über uns", "st": "M", "name": "Sport- & Turnhallenböden", "url": "/objekte/sportboden/", "kw": "turnhallenboden", "vol": 30, "comp": 18, "intent": "H", "ok": "teils", "sc": "Sportbelag-Spezialisten, nicht Parkettleger", "parent": 113, "id": 55, "gi": 2, "grp": "Geschäftskunden", "target": "/objekte/", "why": "Abschnitt auf Gewerbe & Objekte: Einzelseiten je Objektart lohnen sich nicht (nur «turnhallenboden» 30 und «sportboden» 40, alle anderen Objektarten je 10 Suchen). Eine Übersicht mit Abschnitten zu Büro, Schulen, Sporthallen, Hotels und Praxen."}, {"sec": "Über uns", "st": "X", "name": "Ladenbau / Hotels / Spitäler / Pflege", "url": "/objekte/", "why": "Branchenabschnitte mit Referenzen, Hygiene und Hohlkehlen.", "target": "/objekte/", "parent": 113, "id": 117, "gi": 2, "grp": "Geschäftskunden"}, {"sec": "Über uns", "st": "X", "name": "Industrie / Sport / bedruckte Böden", "url": "jeweilige Bodenbelagsseiten", "why": "Querverweise, keine doppelten URLs.", "target": "jeweilige Bodenbelagsseiten", "parent": 133, "id": 116, "gi": 2, "grp": "Geschäftskunden"}, {"sec": "Über uns", "st": "M", "name": "Service", "url": "/service/", "parent": 133, "id": 119, "target": "/geschaeftskunden/", "why": "Keine eigene Service-Übersicht. Die Leistungen stehen in den Bereichen (Parkett schleifen, Fugen erneuern, Vorhangservice …) und für Firmen unter «Für Geschäftskunden». Wie in der alten Struktur.", "gi": 2, "grp": "Geschäftskunden"}, {"sec": "Über uns", "st": "X", "name": "Bodensanierung & Bodenrenovation", "url": "/service/bodensanierung/", "why": "Gestrichen: Top 10 sind Ratgeber, kaum Betriebe.", "drop": true, "kw": "bodenrenovierung", "vol": 40, "comp": 27, "intent": "I", "ok": "teils", "sc": "Ratgeber und deutsche Seiten", "parent": 133, "id": 123, "gi": 2, "grp": "Geschäftskunden"}, {"sec": "Über uns", "st": "X", "name": "Pflegeprodukte", "url": "https://shop.proffwoodcare.ch/richli", "why": "Externer Shop, nicht als interne URL zählen.", "target": "https://shop.proffwoodcare.ch/richli", "nav": true, "parent": 133, "id": 125, "gi": 2, "grp": "Geschäftskunden"}, {"sec": "Über uns", "st": "M", "name": "Dienstleistungen", "url": "/dienstleistungen/", "target": "/geschaeftskunden/", "parent": 133, "id": 126, "gi": 2, "grp": "Geschäftskunden"}, {"sec": "Über uns", "st": "M", "name": "Produkte", "url": "/produkte/", "why": "Redirectziel nach bisherigem Inhalt bestimmen.", "target": "Produkt-Hauptkategorien", "parent": 133, "id": 127, "gi": 2, "grp": "Geschäftskunden"}, {"sec": "Über uns", "st": "X", "name": "Parkettsanierung, Schleifen, Badsanierung, Reparaturen, Treppen, Vorhangservice/-reinigung", "url": "jeweilige Fachseiten", "why": "Serviceübersicht verlinkt, keine doppelten Landingpages.", "target": "jeweilige Fachseiten", "parent": 133, "id": 128, "gi": 2, "grp": "Geschäftskunden"}, {"sec": "Über uns", "st": "K", "name": "Für Verwaltungen", "url": "/verwaltungen/", "parent": 133, "id": 135, "gi": 3, "grp": "Kundengruppen", "live": ["/verwaltungen/"]}, {"sec": "Über uns", "st": "K", "name": "Für Architekten & Bauleitung", "url": "/architekten/", "parent": 133, "id": 134, "gi": 3, "grp": "Kundengruppen", "live": ["/architekten-bauleiter/"]}, {"sec": "Über uns", "st": "M", "name": "Bodenbeläge für Büros", "url": "/objekte/buero/", "why": "Abschnitt auf Gewerbe & Objekte: «büroteppich» 80 Suchen, Top 10 vor allem Shops; übrige Begriffe je 10.", "kw": "teppichboden büro", "vol": 10, "comp": 0, "sc": "keine Daten (zu wenig Suchen)", "parent": 113, "id": 114, "gi": 2, "grp": "Geschäftskunden", "target": "/objekte/"}, {"sec": "Über uns", "st": "M", "name": "Schulen & Kindergärten", "url": "/objekte/schulen-kindergarten/", "why": "Abschnitt auf Gewerbe & Objekte: «bodenbelag schule/kindergarten» je 10 Suchen.", "kw": "bodenbelag kindergarten", "vol": 10, "comp": 0, "sc": "keine Daten (zu wenig Suchen)", "parent": 113, "id": 115, "gi": 2, "grp": "Geschäftskunden", "target": "/objekte/"}, {"sec": "Über uns", "st": "K", "name": "Unterhalt & Mieterwechsel", "url": "/geschaeftskunden/unterhalt-mieterwechsel/", "parent": 133, "id": 124, "gi": 5, "grp": "Angebot für Geschäftskunden"}, {"sec": "Über uns", "st": "K", "name": "Ausschreibungen & Unternehmervarianten", "url": "/geschaeftskunden/ausschreibungen/", "parent": 133, "id": 136, "gi": 5, "grp": "Angebot für Geschäftskunden"}, {"sec": "Über uns", "st": "K", "name": "Muster & Bemusterung", "url": "/geschaeftskunden/muster/", "kw": "bodenbelag muster", "vol": 10, "comp": 0, "sc": "keine Daten (zu wenig Suchen)", "parent": 133, "id": 121, "gi": 5, "grp": "Angebot für Geschäftskunden"}, {"sec": "Parkett", "st": "M", "name": "Bodenpflege & Grundreinigung", "url": "/service/bodenpflege/", "why": "Richli zeigt Pflege heute nur für Parkett: Abschnitt auf Parkett grundreinigen & nachölen. Falls Pflege auch für andere Böden angeboten wird: eigene Seite unter Bodenbeläge.", "kw": "grundreinigung boden", "vol": 10, "comp": 0, "sc": "keine Daten (zu wenig Suchen)", "parent": 4, "id": 122, "gi": 4, "grp": "Dienstleistungen", "target": "/parkett/oelen/"}, {"sec": "Über uns", "st": "X", "name": "Regionen", "url": "/regionen/", "why": "Keine eigene Übersicht: Die Regionen stehen direkt im Menü unter «Über uns», Luzern zuoberst.", "parent": null, "id": 131, "gi": 6, "grp": "Regionen", "target": null}, {"sec": "Über uns", "st": "X", "name": "Hochdorf, Sursee, Willisau, Küssnacht, Horw", "url": "/regionen/", "why": "Gehören zum Luzerner Einzugsgebiet: keine eigene Seite, Ort im Text der Luzern-Seiten erwähnen.", "target": "/regionen/", "parent": 131, "id": 140, "gi": 6, "grp": "Regionen"}, {"id": 9001, "parent": 131, "sec": "Über uns", "st": "N", "name": "Parkett, Böden, Platten & Vorhänge Luzern", "url": "/regionen/luzern/", "why": "Menüseite; sammelt kleine Orte: Kriens 50, Sursee 60, Emmenbrücke 30, Hochdorf 20, Willisau 10, Horw und Küssnacht 0.", "target": null, "nav": false, "drop": false, "kw": null, "vol": null, "comp": null, "pos": null, "md": null, "intent": null, "ok": null, "sc": null, "hint": null, "gi": 6, "grp": "Regionen"}, {"sec": "Über uns", "st": "K", "name": "Parkett & Bodenleger Zug", "url": "/regionen/zug/", "why": "Zug 160, Cham 80, Baar 40 Suchen; Fachbetriebe ranken (hagedorn, holzpunkt).", "kw": "parkett zug", "vol": 40, "comp": 25, "intent": "H", "ok": "ja", "sc": "Lokale Zuger Firmen (Startseite, Ausstellung Zug); greco-inside und schnyder mit Zug-Seiten auf Pos. 6 und 10", "parent": 131, "id": 17, "gi": 6, "grp": "Regionen"}, {"sec": "Über uns", "st": "M", "name": "Parkett Nid- & Obwalden", "url": "/parkett/nid-obwalden/", "why": "Eine Seite für Nid- & Obwalden statt drei.", "target": "/regionen/nid-obwalden/", "kw": "parkett nidwalden", "vol": 10, "comp": 0, "intent": "H", "parent": 53, "id": 18, "gi": 6, "grp": "Regionen"}, {"sec": "Über uns", "st": "M", "name": "Bodenbeläge Zug", "url": "/bodenbelaege/zug/", "why": "Eine Seite für Zug statt zwei.", "target": "/regionen/zug/", "kw": "bodenleger zug", "vol": 20, "comp": 24, "intent": "H", "parent": 17, "id": 52, "gi": 6, "grp": "Regionen"}, {"sec": "Über uns", "st": "K", "name": "Bodenbeläge & Plattenleger Nid- & Obwalden", "url": "/regionen/nid-obwalden/", "why": "Nidwalden 60, Obwalden 40, Stans 20 Suchen.", "kw": "bodenbeläge nidwalden", "vol": 30, "comp": 0, "sc": "keine Daten; «plattenleger nidwalden»: greco-inside mit Nidwalden-Seite auf Pos. 3", "parent": 131, "id": 53, "gi": 6, "grp": "Regionen"}, {"sec": "Über uns", "st": "X", "name": "Plattenleger Nid- & Obwalden", "url": "/platten/nid-obwalden/", "why": "Keine eigene Seite, Teil der Seite Nid- & Obwalden.", "target": "/regionen/nid-obwalden/", "kw": "plattenleger obwalden", "vol": 30, "comp": 21, "intent": "H", "ok": "ja", "sc": "lokale Plattenleger", "parent": 53, "id": 80, "gi": 6, "grp": "Regionen"}, {"sec": "Über uns", "st": "X", "name": "Plattenleger Zug", "url": "/platten/zug/", "why": "Keine eigene Seite, Teil der Zug-Seite.", "target": "/regionen/zug/", "kw": "plattenleger zug", "vol": 10, "comp": 0, "sc": "keine Daten (zu wenig Suchen)", "parent": 17, "id": 82, "gi": 6, "grp": "Regionen"}, {"sec": "Über uns", "st": "N", "name": "Bodenleger & Parkett Aargau", "url": "/regionen/aargau/", "why": "Bodenleger aargau 100 / 27 %, parkett aargau 40; Top 10 nur lokale Bodenleger. Plattenleger als eigene Seite, weil andere Top 10.", "kw": "bodenleger aargau", "vol": 100, "comp": 27, "intent": "H", "ok": "ja", "parent": 131, "id": 182, "gi": 6, "grp": "Regionen"}, {"id": 9300, "sec": "Über uns", "st": "N", "name": "Plattenleger Aargau", "url": "/regionen/aargau-plattenleger/", "why": "plattenleger aargau 100 / 27 %, plattenleger aarau 50; die Top 10 sind ganz andere als bei «bodenleger aargau»: eigene Seite.", "kw": "plattenleger aargau", "vol": 100, "comp": 27, "parent": 131, "gi": 6, "grp": "Regionen"}, {"sec": "Über uns", "st": "X", "name": "Luzern und Umgebung", "url": "bestehende Fachseiten", "why": "Absolute Priorität; Emmen, Horw, Kriens, Ebikon etc. sofern bedient.", "target": "bestehende Fachseiten", "parent": null, "id": 137, "gi": 0, "grp": "Unternehmen"}, {"sec": "Über uns", "st": "X", "name": "Zug, Baar, Cham", "url": "bestehende Fachseiten Zug", "target": "bestehende Fachseiten Zug", "parent": null, "id": 138, "gi": 0, "grp": "Unternehmen"}, {"sec": "Über uns", "st": "X", "name": "Nidwalden, Obwalden, Stans, Sarnen, Engelberg", "url": "gemeinsame Fachseiten Nid- & Obwalden", "target": "gemeinsame Fachseiten Nid- & Obwalden", "parent": null, "id": 139, "gi": 99, "grp": null}, {"sec": "Über uns", "st": "X", "name": "Plattenleger Engelberg / Hochdorf", "url": "Nid- & Obwalden / Luzern", "why": "Keine eigene URL trotz 30 bzw. 20 SV; tatsächliches Kerngebiet hat Vorrang.", "target": "Nid- & Obwalden / Luzern", "parent": null, "id": 141, "gi": 99, "grp": null}, {"sec": "Über uns", "st": "X", "name": "Holzterrassen & Aussendielen", "url": "/aussenbereich/holzterrassen/", "why": "Aussenbereich vorerst weggelassen (Elias klärt).", "drop": true, "parent": null, "id": 152, "gi": 99, "grp": null}, {"sec": "Ratgeber", "st": "K", "name": "Ratgeber", "url": "/ratgeber/", "intent": "I", "parent": null, "id": 153, "gi": 0, "grp": "Übersicht", "live": ["/blog-rund-um-boden-wand-vorhang/"]}, {"sec": "Ratgeber", "st": "X", "name": "Teppich selber verlegen oder verlegen lassen?", "url": "/ratgeber/teppich-verlegen/", "why": "Gestrichen am 9.12.2026: Selbermacher-Thema, bringt kaum Aufträge.", "drop": true, "kw": "teppich verlegen", "vol": 100, "comp": 35, "intent": "I", "parent": 153, "id": 172, "gi": 0, "grp": "Übersicht"}, {"sec": "Ratgeber", "st": "X", "name": "Terrassenplatten richtig verlegen", "url": "/ratgeber/terrassenplatten-verlegen/", "why": "Gestrichen am 9.12.2026: Selbermacher-Thema, bringt kaum Aufträge.", "drop": true, "kw": "terrassenplatten verlegen", "vol": 100, "comp": 35, "intent": "I", "parent": 153, "id": 173, "gi": 0, "grp": "Übersicht"}, {"sec": "Ratgeber", "st": "X", "name": "Untergrund vorbereiten", "url": "/ratgeber/untergrund-vorbereiten/", "why": "Gestrichen am 9.12.2026: Selbermacher-Thema, bringt kaum Aufträge.", "drop": true, "kw": "boden nivellieren", "vol": 40, "comp": 25, "intent": "I", "parent": 153, "id": 174, "gi": 0, "grp": "Übersicht"}, {"sec": "Ratgeber", "st": "X", "name": "Vinyl und Laminat selber verlegen?", "url": "/ratgeber/vinyl-laminat-verlegen/", "why": "Gestrichen am 9.12.2026: Selbermacher-Thema, bringt kaum Aufträge.", "drop": true, "kw": "laminatboden verlegen", "vol": 40, "comp": 25, "intent": "I", "parent": 153, "id": 175, "gi": 0, "grp": "Übersicht"}, {"sec": "Ratgeber", "st": "K", "name": "Parkett geölt oder versiegelt?", "url": "/ratgeber/parkett-geoelt-oder-versiegelt/", "kw": "parkett geölt oder versiegelt was ist besser", "vol": 10, "comp": 7, "pos": 12, "intent": "I", "parent": 153, "id": 161, "rl": 1, "why": "Relaunch 1: Wettbewerb 7 %, rund 320 Suchen (parkett versiegelt 200), richli.ch schon auf Pos. 12. Leser stehen vor Schleifen, Ölen oder Versiegeln und finden die Leistung bei Richli.", "gi": 1, "grp": "Zum Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Kratzer und Dellen im Parkett", "url": "/ratgeber/parkett-kratzer/", "kw": "hohlstellen parkett", "vol": 10, "comp": 6, "pos": 2, "intent": "I", "parent": 153, "id": 163, "rl": 2, "why": "Relaunch 2: Wettbewerb 6 %, rund 310 Suchen (parkett reparieren 250), richli.ch bei «hohlstellen parkett» schon auf Pos. 2. Leser haben einen Schaden und brauchen oft einen Fachmann.", "gi": 1, "grp": "Zum Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Wie ölt man Parkett?", "url": "/ratgeber/parkett-oelen/", "kw": "parkett nachölen", "vol": 20, "comp": 23, "pos": 8, "intent": "I", "parent": 153, "id": 165, "rl": 3, "why": "Relaunch 3: Wettbewerb 23 %, rund 280 Suchen (parkett ölen 250), richli.ch steht schon auf Pos. 8. Wer merkt, wie aufwendig Ölen ist, bucht den Nachöl-Service von Richli.", "gi": 1, "grp": "Zum Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Welcher Boden für welchen Raum?", "url": "/ratgeber/boden-fuer-jeden-raum/", "kw": "bodenbelag bad", "vol": 10, "comp": 22, "intent": "I", "parent": 153, "id": 154, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "P", "name": "Bodenebene Dusche mit Platten", "url": "/ratgeber/bodenebene-dusche/", "kw": "bodenebene dusche", "vol": 60, "comp": 27, "intent": "I", "clar": "Bringt der Artikel heute Besucher? Sonst streichen.", "parent": 153, "id": 155, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Feinsteinzeug oder Keramik?", "url": "/ratgeber/feinsteinzeug-keramik/", "kw": "unterschied feinsteinzeug keramik", "vol": 10, "comp": 0, "intent": "I", "parent": 153, "id": 156, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Naturstein reinigen", "url": "/ratgeber/naturstein-reinigen/", "kw": "steinboden reinigen", "vol": 100, "comp": 29, "intent": "I", "parent": 153, "id": 157, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Parkett im Badezimmer", "url": "/ratgeber/parkett-badezimmer/", "kw": "parkett badezimmer", "vol": 40, "comp": 24, "intent": "I", "parent": 153, "id": 158, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Parkett-Dicke & Verlegerichtung", "url": "/ratgeber/parkett-dicke-verlegerichtung/", "kw": "parkett verlegerichtung", "vol": 20, "comp": 18, "intent": "I", "parent": 153, "id": 159, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Parkett auf Fussbodenheizung", "url": "/ratgeber/parkett-fussbodenheizung/", "kw": "parkett bodenheizung", "vol": 10, "comp": 5, "intent": "I", "parent": 153, "id": 160, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Was kostet Parkett?", "url": "/ratgeber/parkett-kosten/", "kw": "parkett preise", "vol": 30, "comp": 25, "intent": "I", "parent": 153, "id": 162, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Parkett oder Laminat?", "url": "/ratgeber/parkett-oder-laminat/", "kw": "parkett oder laminat", "vol": 40, "comp": 23, "intent": "I", "parent": 153, "id": 164, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Parkett & Holzboden reinigen", "url": "/ratgeber/parkett-reinigen-pflegen/", "kw": "parkett pflegeanleitung", "vol": 10, "comp": 13, "pos": 5, "intent": "I", "parent": 153, "id": 166, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch", "live": ["/unterhaltspflege-reinigung-geoeltes-versiegeltes-parkett/", "/wie-pflege-ich-meinen-parkett/"]}, {"sec": "Ratgeber", "st": "K", "name": "Parkett selber schleifen?", "url": "/ratgeber/parkett-schleifen/", "kw": "parkett versiegeln", "vol": 100, "comp": 36, "pos": 9, "intent": "I", "parent": 153, "id": 167, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Parkett-Verlegemuster", "url": "/ratgeber/parkett-verlegemuster/", "kw": "parkett verlegearten", "vol": 50, "comp": 22, "intent": "I", "parent": 153, "id": 168, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "P", "name": "Parkett verlegen: Ablauf und Kosten", "url": "/ratgeber/parkett-verlegen/", "kw": "parkett schwimmend verlegen", "vol": 50, "comp": 24, "intent": "I", "clar": "Bringt der Artikel heute Besucher? Sonst streichen.", "parent": 153, "id": 169, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Wann Silikonfugen erneuern?", "url": "/ratgeber/silikonfugen/", "kw": "silikonfugen erneuern", "vol": 300, "comp": 34, "intent": "I", "parent": 153, "id": 171, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Vinylboden reinigen", "url": "/ratgeber/vinylboden-reinigen/", "kw": "vinylboden reinigen", "vol": 100, "comp": 29, "intent": "I", "parent": 153, "id": 176, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Ratgeber", "st": "K", "name": "Vorhänge richtig waschen", "url": "/ratgeber/vorhaenge-waschen/", "kw": "vorhänge waschen", "vol": 550, "comp": 34, "intent": "I", "parent": 153, "id": 177, "later": true, "gi": 2, "grp": "Weiterer Ausbau nach dem Relaunch"}, {"sec": "Parkett", "st": "M", "name": "Parkettarten im Vergleich", "url": "/ratgeber/parkettarten/", "why": "Kein eigener Ratgeber: Die Parkettarten stehen schon in der Navigation (Parkettsorten). Begriffe wie «parkettarten» und «massivparkett» kommen auf die Parkett-Übersicht.", "target": "/parkett/", "kw": "parkett arten", "vol": 60, "comp": 24, "intent": "I", "parent": 0, "id": 170, "gi": 0, "grp": "Übersicht"}], "fp": [{"t": "Waschtische: Fertigung aus Platten selbst oder über Partner? Aufmass, Montage und Bilder? Bei Ja eigene Seite.", "a": "Offen: auf richli.ch nicht erwähnt.", "s": "teil"}, {"t": "XXL-Platten und Küchenrückwände: konkrete Formate, Materialien, Referenzen, Leistungsumfang bestätigen.", "a": "Offen: richli.ch nennt keine Formate. Referenz Glasmosaik in Erlebnisküche.", "s": "teil"}, {"t": "Industrie/ESD und Sport: tatsächliche Systeme, Belastungsklassen und Spezialkompetenz klären; keine Versprechen zu Harzbeschichtungen oder Reinräumen ohne Beleg.", "a": "Industrieböden gestrichen. Sportböden bleiben, Relevanz klären (keine Referenz auf richli.ch).", "s": "teil"}, {"t": "Badsanierung/Duschen: vollständige Koordination oder nur Plattenarbeiten?", "a": "Geklärt: Richli koordiniert die ganze Badsanierung. Duschsanierung wird eigene Seite.", "s": "ok"}, {"t": "Zug, Nid-/Obwalden, Uri: Geschäftsbedeutung, Referenzen und regelmässige Tätigkeit bestätigen; Plattenleger Zug nur bei Bedarf.", "a": "Geklärt: Einzugsgebiet laut Kunde Luzern (mit Küssnacht, Horw, Hochdorf, Sursee, Willisau), Zug, Baar, Cham, Nid- und Obwalden sowie Aargau. Uri entfällt.", "s": "ok"}, {"t": "Bodenpflege, Bodensanierung, Holzterrassen, Wandverkleidung, Outdoor-Vorhänge, WOODlife und Teppich-Massanfertigung: Leistungsumfang prüfen.", "a": "Teilweise: WOODlife und Teppiche nach Mass auf richli.ch belegt, Bodensanierung gestrichen. Rest offen.", "s": "teil"}, {"t": "Schulen/Kindergärten: bei fehlenden Referenzen in Objektübersicht integrieren.", "a": "Geklärt: Bilder von Kindergarten-Böden sind vorhanden, eigene Seite bleibt.", "s": "ok"}, {"t": "Bestehende URLs gegen GSC und tatsächlichen Crawl prüfen, insbesondere die roten und orangefarbenen.", "a": "", "s": "offen"}], "prio": ["P1: Luzerner Kernseiten, Ausstellung, Parkettsanierung, XXL-Platten, Küchenrückwände, Teppiche nach Mass, individuelle Objektteppiche, Büroböden, Plattenreparaturen, Beratung sowie Plattenleger Nid-/Obwalden bei bestätigtem Gebiet.", "P2: Vorhangreinigung, Bodenpflege, Schulen/Kindergärten. Offene Spezialleistungen erst nach Freigabe."], "links": {"abgrenzung": [["Parkett sanieren, schleifen, reparieren, ölen", [["/parkett/sanieren/", "parkett sanieren", "Alte und historische Böden komplett erneuern: Schleifen, Reparieren und neue Oberfläche in einem Auftrag."], ["/parkett/schleifen/", "parkett schleifen", "Nur Schleifen und Versiegeln oder Ölen. «Sanieren» aus Titel und H1 nehmen, sobald die neue Seite live ist (heute Pos. 6 für «parkett sanieren»)."], ["/parkett/reparieren/", "parkett reparatur", "Einzelne Schäden: Kratzer, Dellen, Stäbe ersetzen."], ["/parkett/oelen/", "professionelle parkettreinigung", "Pflege ohne Schleifen: Grundreinigung und Nachölen."]]], ["Bad und Platten", [["/platten/badsanierung/", "bad renovation", "Ganzes Bad, von Richli koordiniert."], ["/platten/duschsanierung/", "badewanne durch dusche ersetzen", "Nur die Dusche: Wanne raus, bodenebene Dusche rein."], ["/platten/badezimmer/", "keramikplatten für badezimmer", "Auswahl der Platten fürs Bad, kein Umbau."], ["/ratgeber/bodenebene-dusche/", "bodenebene dusche", "Wissen und Fragen."]]], ["Teppich", [["/bodenbelaege/teppich/", "teppiche luzern", "Spannteppich verlegen, Wohnräume."], ["/bodenbelaege/teppiche-nach-mass/", "teppich nach mass schweiz", "Abgepasste Teppiche, Zuschnitt, Randabschluss."], ["/bodenbelaege/individuelle-objektteppiche/", "objektteppich", "Objekt: Konzeptmuster, Druck, Wegführung (Referenz Kantonsspital Uri)."]]], ["Pflege: Ratgeber oder Leistung", [["/ratgeber/parkett-oelen/ und /ratgeber/parkett-reinigen-pflegen/", "parkett nachölen / parkett pflegeanleitung", "Selber machen."], ["/parkett/oelen/", "professionelle parkettreinigung", "Machen lassen."]]]], "orte": [["Parkett – Luzern (Übersicht)", "/parkett/", 80, ["parkett luzern 30", "parkettleger luzern 10", "parkett verlegen luzern 10", "parkett rothenburg 10", "parkett kriens 10", "parkett firmen luzern 10"]], ["Startseite und Bodenbeläge – Luzern", "/bodenbelaege/", 120, ["bodenleger luzern 60", "bodenbeläge luzern 20", "bodenleger kriens 10", "bodenleger emmenbrücke 10", "bodenbeläge kriens 10", "bodenbeläge ebikon 10"]], ["Plattenleger & Platten – Luzern (Übersicht)", "/platten/", 100, ["plattenleger luzern 40", "plattenleger kriens 10", "plattenleger kanton luzern 10", "plattenleger emmenbrücke 10", "plattengeschäft luzern 10", "plattenausstellung luzern 10", "platten luzern 10"]], ["Vorhänge nach Mass – Luzern", "/vorhaenge/", 100, ["vorhänge luzern 20", "innendekoration luzern 20", "vorhänge kriens 10", "vorhänge emmenbrücke 10", "vorhänge emmen 10", "vorhangatelier luzern 10", "vorhang luzern 10", "innendekorateur luzern 10"]], ["Teppich & Spannteppich", "/bodenbelaege/teppich/", 60, ["teppiche luzern 30", "teppichgeschäft luzern 10", "teppich verlegen luzern 10", "teppich luzern 10"]], ["Badsanierung & Badumbau Luzern", "/platten/badsanierung/", 30, ["badumbau luzern 10", "badsanierung luzern 10", "bad renovieren luzern 10"]], ["Naturstein", "/platten/naturstein/", 40, ["naturstein luzern 20", "natursteine luzern 10", "granit luzern 10"]], ["Parkett schleifen", "/parkett/schleifen/", 10, ["parkett schleifen luzern 10"]], ["Parkett grundreinigen & nachölen", "/parkett/oelen/", 10, ["parkett ölen luzern 10"]], ["Parkett reparieren", "/parkett/reparieren/", 10, ["parkett reparieren luzern 10"]], ["Treppenbeläge", "/parkett/treppen/", 10, ["treppe renovieren luzern 10"]], ["Ausstellung Emmenbrücke", "/ausstellung/", 30, ["badezimmer ausstellung luzern 30"]], ["Parkett, Böden & Platten Zug", "/regionen/zug/", 330, ["parkett zug 40", "parkettleger zug 30", "bodenleger zug 20", "vorhänge zug 10", "vorhänge cham 10", "teppich zug 10", "teppich cham 10", "teppich baar 10", "plattenleger zug 10", "plattenleger kanton zug 10", "plattenleger cham 10", "plattenleger baar 10", "parkett schleifen zug 10", "parkett reinigen zug 10", "parkett reinigen cham 10", "parkett reinigen baar 10", "parkett cham 10", "parkett baar 10", "bodenleger cham 10", "bodenbeläge zug 10", "bodenbeläge cham 10", "bodenbeläge baar 10", "badumbau zug 10", "badumbau cham 10", "badsanierung zug 10", "badsanierung cham 10", "bad renovieren zug 10"]], ["Böden, Parkett & Platten Nid- & Obwalden", "/regionen/nid-obwalden/", 150, ["plattenleger obwalden 30", "plattenleger engelberg 30", "bodenbeläge nidwalden 30", "vorhänge stans 10", "plattenleger nidwalden 10", "parkett stans 10", "parkett obwalden 10", "parkett nidwalden 10", "bodenleger nidwalden 10"]], ["Parkett, Böden & Platten Aargau", "/regionen/aargau/", 0, ["bodenleger aargau 100", "plattenleger aarau 50", "parkett aarau 20", "bodenleger aarau 20", "plattenleger reinach 10", "parkett reinach 10"]], ["Luzern-Seiten (Ort im Text erwähnen)", "Hochdorf, Sursee, Willisau", 0, ["plattenleger hochdorf 20", "vorhänge sursee 10", "teppich sursee 10", "plattenleger sursee 10", "parkett willisau 10", "parkett sursee 10", "bodenleger sursee 10", "bodenbeläge sursee 10"]], ["Keine Seite: kein Einzugsgebiet", "Uri", 0, ["plattenleger uri 10"]]], "matrix": {"cols": ["Luzern & Agglo (Kriens, Emmen, Ebikon, Horw)", "Zug, Baar, Cham", "Nid- & Obwalden", "Aargau (Aarau, Reinach)", "Sursee, Hochdorf, Willisau, Küssnacht"], "rows": [["Parkett", ["title", "Parkett-Übersicht, auf Luzern ausgerichtet", "parkett luzern 30 (Pos. 2), parkettleger luzern 10 (Pos. 3). Top 10: lokale Parkettfirmen; vor richli nur trendparkett.ch"], ["region", "Zug-Seite", "parkett zug 40, parkettleger zug 30, parkett baar 10, parkett cham 10"], ["region", "Nid-/Obwalden-Seite", "parkett obwalden 10, parkett nidwalden 10, parkett stans 10"], ["region", "Aargau-Seite", "parkett aarau 20, parkett reinach 10"], ["text", "Text Parkett-Übersicht", "parkett sursee 10, parkett willisau 10"]], ["Parkett schleifen, ölen, reparieren", ["title", "Fachseiten mit «Luzern» im Titel", "parkett schleifen luzern 10 (Pos. 1), parkett ölen luzern 10, parkett reparieren luzern 10"], ["text", "Text Zug-Seite", "parkett schleifen zug 10, parkett reinigen zug/baar/cham je 10"], null, null, null], ["Bodenbeläge", ["title", "Startseite («bodenleger luzern», Pos. 1) und Bodenbeläge-Übersicht («bodenbeläge luzern», Pos. 4)", "bodenleger luzern 60, bodenbeläge luzern 20, bodenbeläge kriens 10 (Pos. 8). Top 10: lokale Firmen mit Startseite, dazu search.ch und tedi"], ["region", "Zug-Seite", "bodenleger zug 20, bodenbeläge zug 10"], ["region", "Nid-/Obwalden-Seite", "bodenbeläge nidwalden 30, bodenleger nidwalden 10"], ["region", "Aargau-Seite", "bodenleger aargau 100, bodenleger aarau 20"], ["text", "Text Bodenbeläge-Übersicht", "bodenleger sursee 10, bodenbeläge sursee 10"]], ["Teppich", ["title", "Teppich-Seite mit «Luzern» im Titel", "teppiche luzern 30, teppichgeschäft luzern 10 (Pos. 2), teppich luzern 10 (Pos. 5). Top 10 eher Teppichgeschäfte"], ["text", "Text Zug-Seite", "teppich zug 10, teppich baar/cham je 10"], null, null, ["text", "Text Teppich-Seite", "teppich sursee 10"]], ["Vinyl, Laminat, Linoleum, Kork", ["text", "Fachseiten: «Luzern» in Titel und Text", "linoleum luzern 10; vinylboden, laminat, kork luzern ohne Suchen («vinyl luzern» meint Schallplatten)"], null, null, null, null], ["Platten", ["title", "Platten-Übersicht, auf Luzern ausgerichtet", "plattenleger luzern 40 (Pos. 5), platten luzern 10 (Pos. 1), plattenleger emmenbrücke 10 (Pos. 2). Pos. 1 und 2 bei «plattenleger luzern» sind search.ch und ofri"], ["region", "Zug-Seite", "plattenleger zug/baar/cham je 10, plattenleger kanton zug 10"], ["region", "Nid-/Obwalden-Seite", "plattenleger obwalden 30, plattenleger engelberg 30, plattenleger nidwalden 10"], ["region", "Aargau-Seite", "plattenleger aarau 50, plattenleger reinach 10"], ["text", "Text Platten-Übersicht", "plattenleger hochdorf 20, plattenleger sursee 10"]], ["Naturstein", ["title", "Naturstein-Seite mit «Luzern» im Titel", "naturstein luzern 20, natursteine luzern 10 (Pos. 4), granit luzern 10 (Pos. 5)"], null, null, null, null], ["Bad", ["title", "Badsanierung & Badumbau Luzern", "badumbau luzern 10, badsanierung luzern 10, bad renovieren luzern 10. Top 10 lokale Badbauer"], ["text", "Text Zug-Seite", "badumbau/badsanierung zug und cham je 10"], null, null, null], ["Vorhänge", ["title", "Vorhänge-Übersicht mit «Luzern» im Titel", "vorhänge luzern 20, innendekoration luzern 20, vorhang luzern 10 (Pos. 1), vorhänge emmen 10"], ["region", "Zug-Seite", "vorhänge zug 10, vorhänge cham 10. Top 10 lokale Vorhanggeschäfte mit Ortsseiten"], ["text", "Text Nid-/Obwalden-Seite", "vorhänge stans 10"], null, ["text", "Text Vorhänge-Übersicht", "vorhänge sursee 10"]], ["Rollos & Plissees", ["text", "Fachseiten: «Luzern» in Titel und Text", "rollos, plissee luzern ohne Suchen; Top 10 bei Plissee sind Shops"], null, null, null, null], ["Vorhänge nähen & reinigen", ["text", "Nähen & Kürzen: «Nähatelier Luzern» im Text", "nähatelier luzern 30 (Top 10 Schneidereien gemischt), vorhangreinigung luzern ohne Suchen"], null, null, null, null], ["Teppichreinigung", ["text", "Klären: Bietet Richli Teppichreinigung an?", "teppichreinigung luzern 70, Top 10 lokale Reinigungsfirmen. Nur wenn Richli das anbietet, auf der Teppich-Seite erwähnen"], null, null, null, null]]}}};
+  var F = {final:['Final',function(i){return i.st=='K'||i.st=='N'||i.st=='P'}]};
+  var INT = {H:'Handwerker',S:'Händler & Shops',G:'gemischt',I:'Ratgeber'};
+  var cur = 'final';
+  var panel = document.getElementById('struktur');
+  
+  function e(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]}); }
+  function kw(i){
+    if (!i.kw) return '<span class="sm-kw none">kein Hauptkeyword</span>';
+    var c = i.pos ? 'rankt' : (i.comp!=null && i.comp<29 ? 'chance' : (i.comp!=null ? 'hoch' : 'none'));
+    var m = i.vol!=null ? (i.vol+' Suchen · Wettb. '+i.comp+' %'+(i.pos?' · Pos. '+i.pos:'')) : '';
+    var t = '';
+    if (i.st!='M' && i.st!='X'){
+      if (i.intent) t = '<span class="sm-int'+(i.ok=='nein'?' no':'')+'">Top 10: '+INT[i.intent]+(i.ok=='nein'?' (passt nicht)':'')+'</span>';
+      else if (i.sc) t = '<span class="sm-int">Top 10: '+e(i.sc)+'</span>';
+    }
+    return '<span class="sm-kw '+c+'">'+e(i.kw)+'</span>';
+  }
+  function row(i){
+    var s = i.st=='X' ? (i.nav?'Xn':'Xr') : i.st;
+    var tag = '';
+    var u = '<span class="sm-url" title="geplante neue URL">'+e(i.url)+'</span>';
+    if (s=='Xr' && !i.drop) u = '';
+    var z = i.st=='M' ? '<span class="sm-ziel">→ '+e(i.target||'siehe Begründung')+'</span>' : (s=='Xr'&&!i.drop ? '<span class="sm-ziel">→ '+e(i.target||i.url)+'</span>' : '');
+    return '<div class="sm-s-'+s+(i.rl?' sm-rl':'')+(i.later?' sm-later':'')+'"><span class="sm-n">'+e(i.name)+'</span>'+u+(tag?'<span class="sm-tag">'+tag+'</span>':'')+z+kw(i)+
+      (i.md?'<span class="sm-md">Vorschlag in der Datei: «'+e(i.md)+'»</span>':'')+
+      (i.why?'<span class="sm-why">'+e(i.why)+'</span>':'')+'</div>';
+  }
+  function render(){
+    var f = F[cur][1], kids = {}, roots = {}, secs = [], lg = null;
+    D.items.forEach(function(i){ if (secs.indexOf(i.sec)<0) secs.push(i.sec); if (i.parent!=null) (kids[i.parent]=kids[i.parent]||[]).push(i); else (roots[i.sec]=roots[i.sec]||[]).push(i); });
+    function list(a){ var h='', lt=false; a.forEach(function(i){ if (i.later && !lt && f(i)){ lt=true; h += '<li class="sm-later-h">Weiterer Ausbau nach dem Relaunch</li>'; } if (i.grp && i.grp != lg && f(i) && i.grp != 'Übersicht' && !i.later){ lg = i.grp; h += '<li class="sm-grp-h">'+e(i.grp)+'</li>'; } var sub=list(kids[i.id]||[]); h += f(i) ? '<li>'+row(i)+(sub?'<ul>'+sub+'</ul>':'')+'</li>' : sub; }); return h; }
+    var out=''; secs.forEach(function(s){ lg=null; var h=list(roots[s]||[]); if (h) out+='<section><h3>'+e(s)+'</h3><ul>'+h+'</ul></section>'; });
+    var o = document.getElementById('smOut'); if (o) o.innerHTML = out || '<p class="note">Keine Einträge.</p>';
+    var g = document.getElementById('smSeg'); if (!g) return;
+    g.innerHTML = Object.keys(F).length < 2 ? '' : Object.keys(F).map(function(k){ return '<button type="button" data-k="'+k+'" aria-pressed="'+(k==cur)+'">'+F[k][0]+' '+D.items.filter(F[k][1]).length+'</button>'; }).join('');
+  }
+  var g = document.getElementById('smSeg');
+  if (g) g.addEventListener('click', function(ev){ var b = ev.target.closest('button[data-k]'); if (!b) return; cur = b.getAttribute('data-k'); render(); });
+  var d = document.getElementById('smDet');
+  if (d && panel) d.addEventListener('change', function(){ panel.classList.toggle('sm-detail', d.checked); });
+  var fp = document.getElementById('smFp'); if (fp) fp.innerHTML = D.fp.map(function(x){ return '<li class="sm-fp-'+x.s+'">'+e(x.t)+(x.a?'<span class="sm-ans">'+e(x.a)+'</span>':'<span class="sm-ans">Offen</span>')+'</li>'; }).join('');
+  var pr = document.getElementById('smPrio'); if (pr) pr.innerHTML = D.prio.map(e).join('<br>');
+
+  var L = D.links || {};
+  var ab = document.getElementById('smAbg');
+  if (ab && L.abgrenzung) ab.innerHTML = L.abgrenzung.map(function(g){
+    return '<h4 class="sm-h4">'+e(g[0])+'</h4><div class="tbl"><table><thead><tr><th>Seite</th><th>Hauptkeyword</th><th>Zuständig für</th></tr></thead><tbody>'+
+      g[1].map(function(r){ return '<tr><td class="url">'+e(r[0])+'</td><td>'+e(r[1])+'</td><td>'+e(r[2])+'</td></tr>'; }).join('')+'</tbody></table></div>';
+  }).join('');
+  var rg = document.getElementById('smReg');
+  if (rg && L.regeln) rg.innerHTML = L.regeln.map(function(r){ return '<tr><td style="width:18%;font-weight:500">'+e(r[0])+'</td><td>'+e(r[1])+'</td></tr>'; }).join('');
+  var rr = document.getElementById('smRg');
+  if (rr && L.ratgeber) rr.innerHTML = L.ratgeber.map(function(r){ return '<tr><td class="url">'+e(r[0])+'</td><td class="url">'+e(r[1])+'</td></tr>'; }).join('');
+  var ob = document.getElementById('smOrtBody');
+  if (ob && L.orte) ob.innerHTML = L.orte.map(function(r){
+    return '<tr><td><b style="font-weight:500">'+e(r[0])+'</b><br><span class="sm-m">'+e(r[1])+'</span></td><td class="n">'+r[3].length+'</td><td>'+
+      r[3].map(function(k){ return '<span class="sm-kw none" style="margin:2px 4px 2px 0">'+e(k)+'</span>'; }).join('')+'</td></tr>';
+  }).join('');
+  var mh = document.getElementById('smMxHead'), mb = document.getElementById('smMxBody');
+  if (mh && mb && L.matrix){
+    mh.innerHTML = '<tr><th>Bereich</th>' + L.matrix.cols.map(function(c){ return '<th>'+e(c)+'</th>'; }).join('') + '</tr>';
+    mb.innerHTML = L.matrix.rows.map(function(r){
+      return '<tr><td><b style="font-weight:500">'+e(r[0])+'</b></td>' + r.slice(1).map(function(c){
+        if (!c) return '<td class="sm-m">–</td>';
+        return '<td><span class="sm-cell '+c[0]+'">'+e(c[1])+'</span><div class="sm-m" style="margin-top:4px">'+e(c[2])+'</div></td>';
+      }).join('') + '</tr>';
+    }).join('');
+  }
+  render();
+})();
+
+</script>
+<!--SM-END-->
